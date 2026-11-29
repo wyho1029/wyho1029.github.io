@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29 19:55",
-  "run_type": "weekly",
+  "generated": "2026-11-30 06:15",
+  "run_type": "daily",
   "scanned": 2857,
   "thresholds": {
     "day": 80,
@@ -112,37 +112,37 @@
         "why": "月K 轉黃 88分：站穩上升 MA30/MA40（趨勢回調）、主力進場、放量 2.16x、MACD 水上（零軸之上）。"
       },
       {
-        "code": "US.GAP",
-        "name": "Gap, Inc. (The)",
-        "sector": "Consumer Cyclical",
-        "close": 23.68000030517578,
-        "score": 80,
+        "code": "US.NXST",
+        "name": "Nexstar Media Group, Inc.",
+        "sector": "Communication Services",
+        "close": 211.6699981689453,
+        "score": 81,
         "trend": 50,
-        "hdly": 0,
+        "hdly": 8,
         "vol": 12,
-        "vol_ratio": 1.15,
-        "vol_ratio_prev5": 1.15,
+        "vol_ratio": 1.08,
+        "vol_ratio_prev5": 1.03,
         "hc": null,
         "bar_complete": false,
         "stop_ref": null,
         "risk_pct": null,
         "risk_atr": null,
         "target_2r": null,
-        "mcdxx": 8,
+        "mcdxx": 1,
         "macd": 10,
         "second_yellow": 0,
         "sy_pattern": false,
         "sy_above_ma": "na/na",
         "sy_ma_slope": "na/na",
         "futu": null,
-        "mktcap": 8339344384,
-        "pe": 6.5054946,
-        "rating": "buy · 18位分析師",
-        "target": 24.21111,
-        "earnings": "2026-11-20",
-        "summary": "The Gap, Inc. operates as an apparel retail company in the United States, Canada, Japan, Taiwan, and internationally. The company offers apparel, accessories, and personal care products for men, women, and children under the Old Navy, Gap, Banana Republic, and Athleta brands. The company offers its products through company-operated stores, franchise stores, websites, and third-party arrangements, as well as licensing partnerships. It has franchise agreements to operate Old Navy, Gap, Banana Republic, and Athleta in Asia, Europe, Latin America, the Middle East, and Africa. The Gap, Inc. was inc",
+        "mktcap": 6523887104,
+        "pe": 18.932915,
+        "rating": "",
+        "target": 245.375,
+        "earnings": "2026-11-05",
+        "summary": "Nexstar Media Group, Inc. operates as a diversified media company that produces and distributes local and national news, sports, and entertainment contents on the television and digital platforms in the United States. It owns, operates, programs, or provides sales and other services to power television and radio stations; and provides television programming services. The company offers video and display advertising platforms through its own and various third party websites, mobile and over-the-top applications, digital media solutions to media publishers and advertisers, and a consumer product",
         "news": [],
-        "why": "月K 轉黃 80分：站穩上升 MA30/MA40（趨勢回調）、放量 1.15x、MACD 水上（零軸之上）、動能蓄勢（死低）。"
+        "why": "月K 轉黃 81分：站穩上升 MA30/MA40（趨勢回調）、主力進場、放量 1.08x、MACD 水上（零軸之上）、動能蓄勢（死低）。"
       },
       {
         "code": "US.IDXX",
@@ -176,39 +176,6 @@
         "summary": "IDEXX Laboratories, Inc. develops, manufactures, and distributes products for the companion animal veterinary, livestock and poultry, dairy, and water testing industries in the United States and internationally. It operates through three segments: Companion Animal Group; Water Quality Products; and Livestock, Poultry and Dairy. The company offers point-of-care diagnostic solutions, blood and urine chemistry, hematology, immunoassay, urinalysis, cytology/morphology, and coagulation analyzers; and SNAP rapid assays test kits. It also provides commercial reference laboratory diagnostic and consul",
         "news": [],
         "why": "月K 轉黃 80分：站穩上升 MA30/MA40（趨勢回調）、主力進場、放量 1.04x、MACD 水上（零軸之上）。"
-      },
-      {
-        "code": "US.NXST",
-        "name": "Nexstar Media Group, Inc.",
-        "sector": "Communication Services",
-        "close": 211.6699981689453,
-        "score": 80,
-        "trend": 50,
-        "hdly": 8,
-        "vol": 12,
-        "vol_ratio": 1.08,
-        "vol_ratio_prev5": 1.03,
-        "hc": null,
-        "bar_complete": false,
-        "stop_ref": null,
-        "risk_pct": null,
-        "risk_atr": null,
-        "target_2r": null,
-        "mcdxx": 0,
-        "macd": 10,
-        "second_yellow": 0,
-        "sy_pattern": false,
-        "sy_above_ma": "na/na",
-        "sy_ma_slope": "na/na",
-        "futu": null,
-        "mktcap": 6523887104,
-        "pe": 18.932915,
-        "rating": "",
-        "target": 245.375,
-        "earnings": "2026-11-05",
-        "summary": "Nexstar Media Group, Inc. operates as a diversified media company that produces and distributes local and national news, sports, and entertainment contents on the television and digital platforms in the United States. It owns, operates, programs, or provides sales and other services to power television and radio stations; and provides television programming services. The company offers video and display advertising platforms through its own and various third party websites, mobile and over-the-top applications, digital media solutions to media publishers and advertisers, and a consumer product",
-        "news": [],
-        "why": "月K 轉黃 80分：站穩上升 MA30/MA40（趨勢回調）、主力進場、放量 1.08x、MACD 水上（零軸之上）。"
       },
       {
         "code": "US.RYTM",
@@ -639,7 +606,7 @@
           "code": "US.GAP",
           "kind": "stock",
           "name": "Gap, Inc. (The)",
-          "sector": ""
+          "sector": "Consumer Cyclical"
         },
         {
           "month": "2026-11",
@@ -663,7 +630,7 @@
           "code": "US.NXST",
           "kind": "stock",
           "name": "Nexstar Media Group, Inc.",
-          "sector": ""
+          "sector": "Communication Services"
         },
         {
           "month": "2026-11",
@@ -1815,19 +1782,19 @@
     }
   },
   "x_buzz": {
-    "updated": "2026-11-29 19:55",
+    "updated": "2026-11-30 06:15",
     "stale": false,
-    "quota_left": 240,
+    "quota_left": 238,
     "rows": [
       {
         "rank": 1,
         "ticker": "NVDA",
         "name": "NVIDIA Corp",
         "kind": "stock",
-        "buzz": 86.4,
-        "mentions": 653,
-        "bull": 38,
-        "bear": 16,
+        "buzz": 89.6,
+        "mentions": 1727,
+        "bull": 42,
+        "bear": 14,
         "trend": "falling",
         "hist": [
           90.93,
@@ -1836,7 +1803,7 @@
           90.98,
           91.51,
           89.96,
-          86.4
+          89.6
         ]
       },
       {
@@ -1844,10 +1811,10 @@
         "ticker": "SPCX",
         "name": "Space Exploration Technologies Corp",
         "kind": "stock",
-        "buzz": 86.0,
-        "mentions": 448,
-        "bull": 53,
-        "bear": 13,
+        "buzz": 88.6,
+        "mentions": 987,
+        "bull": 52,
+        "bear": 11,
         "trend": "falling",
         "hist": [
           87.4,
@@ -1856,7 +1823,7 @@
           91.62,
           89.41,
           89.04,
-          86.0
+          88.6
         ]
       },
       {
@@ -1864,10 +1831,10 @@
         "ticker": "MU",
         "name": "Micron Technology Inc",
         "kind": "stock",
-        "buzz": 84.5,
-        "mentions": 590,
-        "bull": 14,
-        "bear": 3,
+        "buzz": 87.3,
+        "mentions": 1146,
+        "bull": 24,
+        "bear": 6,
         "trend": "falling",
         "hist": [
           87.61,
@@ -1876,7 +1843,7 @@
           88.4,
           89.1,
           87.87,
-          84.5
+          87.3
         ]
       },
       {
@@ -1884,9 +1851,9 @@
         "ticker": "TSLA",
         "name": "Tesla Inc",
         "kind": "stock",
-        "buzz": 84.0,
-        "mentions": 379,
-        "bull": 39,
+        "buzz": 87.1,
+        "mentions": 820,
+        "bull": 42,
         "bear": 13,
         "trend": "falling",
         "hist": [
@@ -1896,38 +1863,18 @@
           88.46,
           89.2,
           88.02,
-          84.0
+          87.1
         ]
       },
       {
         "rank": 5,
-        "ticker": "IREN",
-        "name": "Iris Energy Ltd",
-        "kind": "stock",
-        "buzz": 83.9,
-        "mentions": 320,
-        "bull": 34,
-        "bear": 19,
-        "trend": "falling",
-        "hist": [
-          86.72,
-          87.25,
-          88.53,
-          87.47,
-          87.7,
-          87.57,
-          83.9
-        ]
-      },
-      {
-        "rank": 6,
         "ticker": "ANT",
         "name": "Anthropic, PBC",
         "kind": "stock",
-        "buzz": 83.8,
-        "mentions": 328,
-        "bull": 40,
-        "bear": 27,
+        "buzz": 87.0,
+        "mentions": 774,
+        "bull": 44,
+        "bear": 21,
         "trend": "stable",
         "hist": [
           85.37,
@@ -1936,38 +1883,18 @@
           87.13,
           88.61,
           88.27,
-          83.8
+          87.0
         ]
       },
       {
-        "rank": 7,
-        "ticker": "GOOGL",
-        "name": "Alphabet Inc - Class A",
-        "kind": "stock",
-        "buzz": 82.9,
-        "mentions": 275,
-        "bull": 51,
-        "bear": 9,
-        "trend": "falling",
-        "hist": [
-          85.93,
-          87.69,
-          89.05,
-          87.94,
-          88.39,
-          87.13,
-          82.9
-        ]
-      },
-      {
-        "rank": 8,
+        "rank": 6,
         "ticker": "NBIS",
         "name": "Nebius Group N.V. - Class A",
         "kind": "stock",
-        "buzz": 82.9,
-        "mentions": 261,
-        "bull": 36,
-        "bear": 10,
+        "buzz": 87.0,
+        "mentions": 690,
+        "bull": 44,
+        "bear": 11,
         "trend": "falling",
         "hist": [
           87.12,
@@ -1976,57 +1903,77 @@
           87.79,
           88.34,
           87.47,
-          82.9
+          87.0
+        ]
+      },
+      {
+        "rank": 7,
+        "ticker": "MSTR",
+        "name": "Microstrategy Inc - Class A",
+        "kind": "stock",
+        "buzz": 86.9,
+        "mentions": 623,
+        "bull": 29,
+        "bear": 29,
+        "trend": "stable",
+        "hist": [
+          82.09,
+          84.62,
+          88.09,
+          86.08,
+          86.54,
+          85.21,
+          86.9
+        ]
+      },
+      {
+        "rank": 8,
+        "ticker": "IREN",
+        "name": "Iris Energy Ltd",
+        "kind": "stock",
+        "buzz": 86.8,
+        "mentions": 694,
+        "bull": 38,
+        "bear": 20,
+        "trend": "falling",
+        "hist": [
+          86.72,
+          87.25,
+          88.53,
+          87.47,
+          87.7,
+          87.57,
+          86.8
         ]
       },
       {
         "rank": 9,
-        "ticker": "MSFT",
-        "name": "Microsoft Corporation",
+        "ticker": "GOOGL",
+        "name": "Alphabet Inc - Class A",
         "kind": "stock",
-        "buzz": 82.0,
-        "mentions": 149,
-        "bull": 40,
-        "bear": 5,
+        "buzz": 86.4,
+        "mentions": 629,
+        "bull": 52,
+        "bear": 10,
         "trend": "falling",
         "hist": [
-          84.38,
-          86.24,
-          87.31,
-          86.79,
-          87.46,
-          84.99,
-          82.0
+          85.93,
+          87.69,
+          89.05,
+          87.94,
+          88.39,
+          87.13,
+          86.4
         ]
       },
       {
         "rank": 10,
-        "ticker": "SPY",
-        "name": "SPDR S&P 500 ETF Trust",
-        "kind": "etf",
-        "buzz": 81.5,
-        "mentions": 182,
-        "bull": 32,
-        "bear": 15,
-        "trend": "falling",
-        "hist": [
-          87.01,
-          87.91,
-          89.34,
-          87.06,
-          89.27,
-          87.45,
-          81.5
-        ]
-      },
-      {
-        "rank": 11,
         "ticker": "AMZN",
         "name": "Amazon.com Inc",
         "kind": "stock",
-        "buzz": 81.4,
-        "mentions": 187,
-        "bull": 42,
+        "buzz": 86.0,
+        "mentions": 535,
+        "bull": 49,
         "bear": 10,
         "trend": "falling",
         "hist": [
@@ -2036,18 +1983,18 @@
           87.09,
           88.32,
           86.18,
-          81.4
+          86.0
         ]
       },
       {
-        "rank": 12,
+        "rank": 11,
         "ticker": "AMD",
         "name": "Advanced Micro Devices Inc",
         "kind": "stock",
-        "buzz": 81.3,
-        "mentions": 177,
-        "bull": 45,
-        "bear": 9,
+        "buzz": 85.7,
+        "mentions": 506,
+        "bull": 47,
+        "bear": 7,
         "trend": "falling",
         "hist": [
           85.13,
@@ -2056,7 +2003,27 @@
           87.31,
           87.98,
           85.71,
-          81.3
+          85.7
+        ]
+      },
+      {
+        "rank": 12,
+        "ticker": "SPY",
+        "name": "SPDR S&P 500 ETF Trust",
+        "kind": "etf",
+        "buzz": 85.6,
+        "mentions": 512,
+        "bull": 34,
+        "bear": 14,
+        "trend": "falling",
+        "hist": [
+          87.01,
+          87.91,
+          89.34,
+          87.06,
+          89.27,
+          87.46,
+          85.6
         ]
       },
       {
@@ -2064,11 +2031,11 @@
         "ticker": "CRWV",
         "name": "CoreWeave Inc - Class A",
         "kind": "stock",
-        "buzz": 81.1,
-        "mentions": 131,
-        "bull": 34,
+        "buzz": 85.3,
+        "mentions": 419,
+        "bull": 42,
         "bear": 15,
-        "trend": "falling",
+        "trend": "stable",
         "hist": [
           84.87,
           85.46,
@@ -2076,7 +2043,7 @@
           85.23,
           86.39,
           85.27,
-          81.1
+          85.3
         ]
       },
       {
@@ -2084,11 +2051,11 @@
         "ticker": "SNDK",
         "name": "Sandisk Corp",
         "kind": "stock",
-        "buzz": 81.1,
-        "mentions": 166,
-        "bull": 37,
-        "bear": 11,
-        "trend": "falling",
+        "buzz": 85.3,
+        "mentions": 436,
+        "bull": 47,
+        "bear": 9,
+        "trend": "stable",
         "hist": [
           83.45,
           86.32,
@@ -2096,38 +2063,18 @@
           86.04,
           87.81,
           86.27,
-          81.1
+          85.3
         ]
       },
       {
         "rank": 15,
-        "ticker": "GME",
-        "name": "Gamestop Corporation - Class A",
-        "kind": "stock",
-        "buzz": 80.1,
-        "mentions": 124,
-        "bull": 27,
-        "bear": 13,
-        "trend": "falling",
-        "hist": [
-          84.83,
-          87.71,
-          87.31,
-          85.83,
-          86.9,
-          84.56,
-          80.1
-        ]
-      },
-      {
-        "rank": 16,
         "ticker": "META",
         "name": "Meta Platforms Inc - Class A",
         "kind": "stock",
-        "buzz": 79.9,
-        "mentions": 140,
-        "bull": 34,
-        "bear": 9,
+        "buzz": 84.9,
+        "mentions": 397,
+        "bull": 42,
+        "bear": 11,
         "trend": "falling",
         "hist": [
           85.75,
@@ -2136,78 +2083,58 @@
           86.96,
           87.69,
           85.09,
-          79.9
+          84.9
+        ]
+      },
+      {
+        "rank": 16,
+        "ticker": "QQQ",
+        "name": "Invesco QQQ Trust Series 1",
+        "kind": "etf",
+        "buzz": 84.9,
+        "mentions": 460,
+        "bull": 32,
+        "bear": 14,
+        "trend": "falling",
+        "hist": [
+          86.86,
+          87.68,
+          88.96,
+          87.34,
+          88.61,
+          86.15,
+          84.9
         ]
       },
       {
         "rank": 17,
-        "ticker": "MSTR",
-        "name": "Microstrategy Inc - Class A",
+        "ticker": "MSFT",
+        "name": "Microsoft Corporation",
         "kind": "stock",
-        "buzz": 79.8,
-        "mentions": 148,
-        "bull": 30,
-        "bear": 18,
+        "buzz": 84.7,
+        "mentions": 379,
+        "bull": 46,
+        "bear": 9,
         "trend": "falling",
         "hist": [
-          82.09,
-          84.62,
-          88.09,
-          86.08,
-          86.54,
-          85.21,
-          79.8
+          84.38,
+          86.24,
+          87.31,
+          86.79,
+          87.46,
+          84.99,
+          84.7
         ]
       },
       {
         "rank": 18,
-        "ticker": "TSM",
-        "name": "Taiwan Semiconductor Manufacturing",
-        "kind": "stock",
-        "buzz": 79.8,
-        "mentions": 126,
-        "bull": 37,
-        "bear": 5,
-        "trend": "falling",
-        "hist": [
-          83.47,
-          86.44,
-          84.12,
-          83.16,
-          85.16,
-          82.26,
-          79.8
-        ]
-      },
-      {
-        "rank": 19,
-        "ticker": "INTC",
-        "name": "Intel Corp",
-        "kind": "stock",
-        "buzz": 79.6,
-        "mentions": 130,
-        "bull": 22,
-        "bear": 18,
-        "trend": "falling",
-        "hist": [
-          83.52,
-          85.44,
-          85.26,
-          83.16,
-          86.16,
-          83.1,
-          79.6
-        ]
-      },
-      {
-        "rank": 20,
         "ticker": "PLTR",
         "name": "Palantir Technologies Inc - Class A",
         "kind": "stock",
-        "buzz": 79.5,
-        "mentions": 134,
-        "bull": 29,
-        "bear": 8,
+        "buzz": 84.4,
+        "mentions": 345,
+        "bull": 42,
+        "bear": 7,
         "trend": "falling",
         "hist": [
           83.58,
@@ -2216,97 +2143,77 @@
           86.36,
           87.96,
           84.67,
-          79.5
+          84.4
+        ]
+      },
+      {
+        "rank": 19,
+        "ticker": "ASTS",
+        "name": "AST SpaceMobile Inc - Class A",
+        "kind": "stock",
+        "buzz": 84.3,
+        "mentions": 364,
+        "bull": 33,
+        "bear": 22,
+        "trend": "stable",
+        "hist": [
+          83.86,
+          85.52,
+          87.66,
+          85.82,
+          87.36,
+          85.76,
+          84.3
+        ]
+      },
+      {
+        "rank": 20,
+        "ticker": "MRVL",
+        "name": "Marvell Technology Inc",
+        "kind": "stock",
+        "buzz": 84.1,
+        "mentions": 367,
+        "bull": 47,
+        "bear": 5,
+        "trend": "rising",
+        "hist": [
+          82.0,
+          84.9,
+          84.09,
+          81.37,
+          84.35,
+          83.28,
+          84.1
         ]
       },
       {
         "rank": 21,
-        "ticker": "RKLB",
-        "name": "Rocket Lab USA Inc",
+        "ticker": "GME",
+        "name": "Gamestop Corporation - Class A",
         "kind": "stock",
-        "buzz": 79.4,
-        "mentions": 122,
-        "bull": 21,
-        "bear": 7,
+        "buzz": 84.0,
+        "mentions": 266,
+        "bull": 37,
+        "bear": 16,
         "trend": "falling",
         "hist": [
-          84.19,
-          84.81,
-          86.38,
-          85.28,
-          87.14,
-          83.56,
-          79.4
+          84.83,
+          87.71,
+          87.31,
+          85.83,
+          86.9,
+          84.58,
+          84.0
         ]
       },
       {
         "rank": 22,
-        "ticker": "QQQ",
-        "name": "Invesco QQQ Trust Series 1",
-        "kind": "etf",
-        "buzz": 79.2,
-        "mentions": 139,
-        "bull": 29,
-        "bear": 15,
-        "trend": "falling",
-        "hist": [
-          86.86,
-          87.68,
-          88.96,
-          87.34,
-          88.61,
-          86.14,
-          79.2
-        ]
-      },
-      {
-        "rank": 23,
-        "ticker": "AAPL",
-        "name": "Apple Inc",
-        "kind": "stock",
-        "buzz": 79.0,
-        "mentions": 126,
-        "bull": 39,
-        "bear": 15,
-        "trend": "stable",
-        "hist": [
-          85.38,
-          85.72,
-          86.79,
-          85.31,
-          87.68,
-          85.06,
-          79.0
-        ]
-      },
-      {
-        "rank": 24,
-        "ticker": "AI",
-        "name": "C3.ai Inc - Class A",
-        "kind": "stock",
-        "buzz": 78.8,
-        "mentions": 119,
-        "bull": 42,
-        "bear": 1,
-        "trend": "rising",
-        "hist": [
-          78.62,
-          69.92,
-          78.14,
-          78.95,
-          79.5,
-          77.91,
-          78.8
-        ]
-      },
-      {
-        "rank": 25,
         "ticker": "AVGO",
         "name": "Broadcom Inc",
         "kind": "stock",
-        "buzz": 78.5,
-        "mentions": 122,
-        "bull": 30,
+        "buzz": 83.9,
+        "mentions": 345,
+        "bull": 39,
         "bear": 6,
         "trend": "falling",
         "hist": [
@@ -2316,137 +2223,117 @@
           85.76,
           86.06,
           84.78,
-          78.5
+          83.9
+        ]
+      },
+      {
+        "rank": 23,
+        "ticker": "RKLB",
+        "name": "Rocket Lab USA Inc",
+        "kind": "stock",
+        "buzz": 83.9,
+        "mentions": 314,
+        "bull": 45,
+        "bear": 7,
+        "trend": "stable",
+        "hist": [
+          84.19,
+          84.81,
+          86.38,
+          85.28,
+          87.14,
+          83.56,
+          83.9
+        ]
+      },
+      {
+        "rank": 24,
+        "ticker": "AAPL",
+        "name": "Apple Inc",
+        "kind": "stock",
+        "buzz": 83.8,
+        "mentions": 361,
+        "bull": 44,
+        "bear": 14,
+        "trend": "stable",
+        "hist": [
+          85.38,
+          85.72,
+          86.79,
+          85.31,
+          87.68,
+          85.06,
+          83.8
+        ]
+      },
+      {
+        "rank": 25,
+        "ticker": "INTC",
+        "name": "Intel Corp",
+        "kind": "stock",
+        "buzz": 83.5,
+        "mentions": 307,
+        "bull": 33,
+        "bear": 21,
+        "trend": "falling",
+        "hist": [
+          83.52,
+          85.44,
+          85.26,
+          83.16,
+          86.16,
+          83.1,
+          83.5
         ]
       },
       {
         "rank": 26,
-        "ticker": "MRVL",
-        "name": "Marvell Technology Inc",
+        "ticker": "SOFI",
+        "name": "SoFi Technologies Inc",
         "kind": "stock",
-        "buzz": 78.3,
-        "mentions": 111,
-        "bull": 30,
-        "bear": 8,
-        "trend": "stable",
+        "buzz": 82.8,
+        "mentions": 228,
+        "bull": 37,
+        "bear": 7,
+        "trend": "falling",
         "hist": [
-          82.0,
-          84.9,
-          84.09,
-          81.37,
-          84.35,
-          83.28,
-          78.3
+          82.22,
+          84.94,
+          87.16,
+          84.91,
+          86.75,
+          83.99,
+          82.8
         ]
       },
       {
         "rank": 27,
-        "ticker": "ASTS",
-        "name": "AST SpaceMobile Inc - Class A",
+        "ticker": "TSM",
+        "name": "Taiwan Semiconductor Manufacturing",
         "kind": "stock",
-        "buzz": 78.1,
-        "mentions": 127,
-        "bull": 20,
-        "bear": 17,
+        "buzz": 82.8,
+        "mentions": 257,
+        "bull": 43,
+        "bear": 7,
         "trend": "falling",
         "hist": [
-          83.86,
-          85.52,
-          87.66,
-          85.82,
-          87.36,
-          85.75,
-          78.1
+          83.47,
+          86.44,
+          84.12,
+          83.16,
+          85.16,
+          82.26,
+          82.8
         ]
       },
       {
         "rank": 28,
-        "ticker": "GOLD",
-        "name": "Randgold Resources Ltd",
-        "kind": "stock",
-        "buzz": 77.7,
-        "mentions": 65,
-        "bull": 32,
-        "bear": 3,
-        "trend": "falling",
-        "hist": [
-          82.83,
-          81.75,
-          84.65,
-          85.11,
-          85.34,
-          80.91,
-          77.7
-        ]
-      },
-      {
-        "rank": 29,
-        "ticker": "NFLX",
-        "name": "Netflix Inc",
-        "kind": "stock",
-        "buzz": 77.7,
-        "mentions": 108,
-        "bull": 34,
-        "bear": 6,
-        "trend": "stable",
-        "hist": [
-          81.04,
-          83.22,
-          82.9,
-          82.36,
-          83.57,
-          81.78,
-          77.7
-        ]
-      },
-      {
-        "rank": 30,
-        "ticker": "AXTI",
-        "name": "AXT Inc",
-        "kind": "stock",
-        "buzz": 77.3,
-        "mentions": 81,
-        "bull": 9,
-        "bear": 5,
-        "trend": "rising",
-        "hist": [
-          79.54,
-          74.69,
-          74.34,
-          75.04,
-          80.62,
-          73.61,
-          77.3
-        ]
-      },
-      {
-        "rank": 31,
-        "ticker": "AAOI",
-        "name": "Applied Optoelectronics Inc",
-        "kind": "stock",
-        "buzz": 77.2,
-        "mentions": 58,
-        "bull": 16,
-        "bear": 7,
-        "trend": "falling",
-        "hist": [
-          80.82,
-          85.49,
-          81.51,
-          80.51,
-          82.62,
-          78.85,
-          77.2
-        ]
-      },
-      {
-        "rank": 32,
         "ticker": "HOOD",
         "name": "Robinhood Markets Inc - Class A",
         "kind": "stock",
-        "buzz": 77.1,
-        "mentions": 109,
-        "bull": 20,
+        "buzz": 82.5,
+        "mentions": 221,
+        "bull": 35,
         "bear": 6,
         "trend": "falling",
         "hist": [
@@ -2456,118 +2343,78 @@
           83.45,
           86.32,
           81.97,
-          77.1
+          82.5
         ]
       },
       {
-        "rank": 33,
-        "ticker": "SOFI",
-        "name": "SoFi Technologies Inc",
+        "rank": 29,
+        "ticker": "GOLD",
+        "name": "Randgold Resources Ltd",
         "kind": "stock",
-        "buzz": 77.0,
-        "mentions": 100,
-        "bull": 20,
+        "buzz": 82.0,
+        "mentions": 199,
+        "bull": 43,
         "bear": 9,
         "trend": "falling",
         "hist": [
-          82.22,
-          84.94,
-          87.16,
-          84.91,
-          86.75,
-          83.99,
-          77.0
+          82.83,
+          81.75,
+          84.65,
+          85.11,
+          85.34,
+          80.91,
+          82.0
         ]
       },
       {
-        "rank": 34,
-        "ticker": "COIN",
-        "name": "Coinbase Global Inc - Class A",
+        "rank": 30,
+        "ticker": "CRM",
+        "name": "Salesforce Inc",
         "kind": "stock",
-        "buzz": 76.6,
-        "mentions": 114,
-        "bull": 11,
-        "bear": 8,
-        "trend": "falling",
-        "hist": [
-          78.07,
-          82.74,
-          86.34,
-          84.27,
-          85.87,
-          81.98,
-          76.6
-        ]
-      },
-      {
-        "rank": 35,
-        "ticker": "OPEN",
-        "name": "Opendoor Technologies Inc",
-        "kind": "stock",
-        "buzz": 76.5,
-        "mentions": 70,
-        "bull": 26,
-        "bear": 3,
-        "trend": "falling",
-        "hist": [
-          81.25,
-          82.69,
-          84.13,
-          81.76,
-          83.16,
-          81.25,
-          76.5
-        ]
-      },
-      {
-        "rank": 36,
-        "ticker": "LITE",
-        "name": "Lumentum Holdings Inc",
-        "kind": "stock",
-        "buzz": 76.3,
-        "mentions": 70,
-        "bull": 20,
-        "bear": 4,
+        "buzz": 81.6,
+        "mentions": 204,
+        "bull": 31,
+        "bear": 5,
         "trend": "rising",
         "hist": [
-          79.15,
-          81.62,
-          81.21,
-          78.87,
-          82.48,
-          80.18,
-          76.3
+          78.37,
+          72.97,
+          79.3,
+          77.31,
+          80.65,
+          79.66,
+          81.6
         ]
       },
       {
-        "rank": 37,
-        "ticker": "AMC",
-        "name": "AMC Entertainment Holdings Inc - Class A",
+        "rank": 31,
+        "ticker": "NFLX",
+        "name": "Netflix Inc",
         "kind": "stock",
-        "buzz": 76.1,
-        "mentions": 82,
-        "bull": 16,
-        "bear": 13,
-        "trend": "falling",
+        "buzz": 81.5,
+        "mentions": 223,
+        "bull": 39,
+        "bear": 9,
+        "trend": "stable",
         "hist": [
-          81.97,
-          85.0,
-          85.0,
-          83.52,
-          84.24,
-          81.18,
-          76.1
+          81.04,
+          83.22,
+          82.9,
+          82.36,
+          83.57,
+          81.78,
+          81.5
         ]
       },
       {
-        "rank": 38,
+        "rank": 32,
         "ticker": "ORCL",
         "name": "Oracle Corp",
         "kind": "stock",
-        "buzz": 75.5,
-        "mentions": 88,
-        "bull": 16,
-        "bear": 20,
+        "buzz": 81.3,
+        "mentions": 255,
+        "bull": 20,
+        "bear": 30,
         "trend": "falling",
         "hist": [
           81.49,
@@ -2576,77 +2423,77 @@
           83.51,
           84.32,
           82.29,
-          75.5
+          81.3
         ]
       },
       {
-        "rank": 39,
-        "ticker": "ICE",
-        "name": "Intercontinental Exchange Inc",
+        "rank": 33,
+        "ticker": "AI",
+        "name": "C3.ai Inc - Class A",
         "kind": "stock",
-        "buzz": 75.3,
-        "mentions": 44,
-        "bull": 45,
+        "buzz": 81.0,
+        "mentions": 159,
+        "bull": 40,
         "bear": 2,
         "trend": "rising",
         "hist": [
-          50.7,
-          44.34,
-          29.49,
-          32.62,
-          0.0,
-          52.83,
-          75.3
+          78.62,
+          69.92,
+          78.14,
+          78.95,
+          79.5,
+          77.91,
+          81.0
         ]
       },
       {
-        "rank": 40,
-        "ticker": "JPM",
-        "name": "JPMorgan Chase & Company",
+        "rank": 34,
+        "ticker": "AAOI",
+        "name": "Applied Optoelectronics Inc",
         "kind": "stock",
-        "buzz": 75.2,
-        "mentions": 72,
-        "bull": 21,
-        "bear": 3,
+        "buzz": 80.7,
+        "mentions": 116,
+        "bull": 24,
+        "bear": 9,
+        "trend": "falling",
+        "hist": [
+          80.82,
+          85.49,
+          81.51,
+          80.51,
+          82.62,
+          78.85,
+          80.7
+        ]
+      },
+      {
+        "rank": 35,
+        "ticker": "SKHY",
+        "name": "SK hynix Inc. American Depositary Shares",
+        "kind": "stock",
+        "buzz": 80.6,
+        "mentions": 98,
+        "bull": 44,
+        "bear": 12,
         "trend": "stable",
         "hist": [
-          79.03,
-          79.14,
-          81.76,
-          81.31,
-          81.58,
-          79.37,
-          75.2
+          79.88,
+          82.03,
+          82.3,
+          81.56,
+          83.42,
+          82.48,
+          80.6
         ]
       },
       {
-        "rank": 41,
-        "ticker": "WMT",
-        "name": "Walmart Inc",
-        "kind": "stock",
-        "buzz": 75.0,
-        "mentions": 76,
-        "bull": 22,
-        "bear": 14,
-        "trend": "stable",
-        "hist": [
-          80.55,
-          82.21,
-          81.68,
-          81.48,
-          82.68,
-          83.39,
-          75.0
-        ]
-      },
-      {
-        "rank": 42,
+        "rank": 36,
         "ticker": "COHR",
         "name": "Coherent Corp",
         "kind": "stock",
-        "buzz": 74.9,
-        "mentions": 63,
-        "bull": 19,
+        "buzz": 80.5,
+        "mentions": 152,
+        "bull": 35,
         "bear": 5,
         "trend": "rising",
         "hist": [
@@ -2656,119 +2503,79 @@
           81.88,
           83.95,
           81.25,
-          74.9
+          80.5
         ]
       },
       {
-        "rank": 43,
-        "ticker": "BABA",
-        "name": "Alibaba Group Holding Ltd",
+        "rank": 37,
+        "ticker": "OPEN",
+        "name": "Opendoor Technologies Inc",
         "kind": "stock",
-        "buzz": 74.8,
-        "mentions": 79,
-        "bull": 13,
-        "bear": 14,
-        "trend": "rising",
-        "hist": [
-          79.23,
-          78.39,
-          78.97,
-          79.8,
-          82.16,
-          78.15,
-          74.8
-        ]
-      },
-      {
-        "rank": 44,
-        "ticker": "KO",
-        "name": "Coca-Cola Company",
-        "kind": "stock",
-        "buzz": 74.3,
-        "mentions": 63,
-        "bull": 24,
+        "buzz": 80.5,
+        "mentions": 126,
+        "bull": 31,
         "bear": 6,
+        "trend": "falling",
+        "hist": [
+          81.25,
+          82.69,
+          84.13,
+          81.76,
+          83.16,
+          81.25,
+          80.5
+        ]
+      },
+      {
+        "rank": 38,
+        "ticker": "SNOW",
+        "name": "Snowflake Inc - Class A",
+        "kind": "stock",
+        "buzz": 80.5,
+        "mentions": 190,
+        "bull": 25,
+        "bear": 10,
         "trend": "rising",
         "hist": [
-          79.62,
-          79.99,
-          80.15,
-          80.37,
-          81.13,
-          81.42,
-          74.3
+          79.18,
+          65.41,
+          75.56,
+          80.95,
+          81.27,
+          78.96,
+          80.5
         ]
       },
       {
-        "rank": 45,
-        "ticker": "CRM",
-        "name": "Salesforce Inc",
+        "rank": 39,
+        "ticker": "COIN",
+        "name": "Coinbase Global Inc - Class A",
         "kind": "stock",
-        "buzz": 74.2,
-        "mentions": 68,
-        "bull": 16,
-        "bear": 4,
-        "trend": "rising",
+        "buzz": 80.2,
+        "mentions": 188,
+        "bull": 15,
+        "bear": 11,
+        "trend": "falling",
         "hist": [
-          78.37,
-          72.97,
-          79.3,
-          77.31,
-          80.65,
-          79.66,
-          74.2
+          78.07,
+          82.74,
+          86.34,
+          84.27,
+          85.87,
+          81.98,
+          80.2
         ]
       },
       {
-        "rank": 46,
-        "ticker": "DJT",
-        "name": "Trump Media & Technology Group Corp",
-        "kind": "stock",
-        "buzz": 74.2,
-        "mentions": 75,
-        "bull": 3,
-        "bear": 16,
-        "trend": "rising",
-        "hist": [
-          75.45,
-          69.11,
-          72.02,
-          73.55,
-          74.92,
-          76.87,
-          74.2
-        ]
-      },
-      {
-        "rank": 47,
-        "ticker": "SKHY",
-        "name": "SK hynix Inc. American Depositary Shares",
-        "kind": "stock",
-        "buzz": 74.2,
-        "mentions": 39,
-        "bull": 46,
-        "bear": 13,
-        "trend": "stable",
-        "hist": [
-          79.88,
-          82.03,
-          82.3,
-          81.56,
-          83.42,
-          82.48,
-          74.2
-        ]
-      },
-      {
-        "rank": 48,
+        "rank": 40,
         "ticker": "CRDO",
         "name": "Credo Technology Group Holding Ltd",
         "kind": "stock",
-        "buzz": 74.0,
-        "mentions": 70,
-        "bull": 19,
-        "bear": 1,
-        "trend": "stable",
+        "buzz": 80.1,
+        "mentions": 144,
+        "bull": 30,
+        "bear": 5,
+        "trend": "rising",
         "hist": [
           81.73,
           80.67,
@@ -2776,38 +2583,38 @@
           80.09,
           81.87,
           78.33,
-          74.0
+          80.1
         ]
       },
       {
-        "rank": 49,
-        "ticker": "SHOP",
-        "name": "Shopify Inc - Class A",
+        "rank": 41,
+        "ticker": "NIO",
+        "name": "NIO Inc",
         "kind": "stock",
-        "buzz": 73.6,
-        "mentions": 62,
-        "bull": 21,
-        "bear": 0,
+        "buzz": 80.1,
+        "mentions": 137,
+        "bull": 34,
+        "bear": 11,
         "trend": "rising",
         "hist": [
-          83.28,
-          68.6,
-          70.33,
-          76.87,
-          80.06,
-          78.51,
-          73.6
+          78.9,
+          80.5,
+          80.66,
+          79.51,
+          82.95,
+          78.54,
+          80.1
         ]
       },
       {
-        "rank": 50,
+        "rank": 42,
         "ticker": "TEL",
         "name": "TE Connectivity plc",
         "kind": "stock",
-        "buzz": 73.5,
-        "mentions": 55,
-        "bull": 51,
-        "bear": 4,
+        "buzz": 80.1,
+        "mentions": 116,
+        "bull": 47,
+        "bear": 7,
         "trend": "falling",
         "hist": [
           27.29,
@@ -2816,58 +2623,78 @@
           81.83,
           80.2,
           78.2,
-          73.5
+          80.1
         ]
       },
       {
-        "rank": 51,
-        "ticker": "DELL",
-        "name": "Dell Technologies Inc - Class C",
+        "rank": 43,
+        "ticker": "APP",
+        "name": "Applovin Corp - Class A",
         "kind": "stock",
-        "buzz": 73.4,
-        "mentions": 47,
-        "bull": 23,
+        "buzz": 80.0,
+        "mentions": 98,
+        "bull": 48,
+        "bear": 6,
+        "trend": "stable",
+        "hist": [
+          80.93,
+          81.47,
+          80.11,
+          79.31,
+          82.15,
+          80.17,
+          80.0
+        ]
+      },
+      {
+        "rank": 44,
+        "ticker": "AXTI",
+        "name": "AXT Inc",
+        "kind": "stock",
+        "buzz": 80.0,
+        "mentions": 127,
+        "bull": 13,
         "bear": 4,
-        "trend": "falling",
+        "trend": "rising",
         "hist": [
-          82.94,
-          87.18,
-          87.89,
-          83.63,
-          83.85,
-          80.22,
-          73.4
+          79.54,
+          74.69,
+          74.34,
+          75.04,
+          80.62,
+          73.61,
+          80.0
         ]
       },
       {
-        "rank": 52,
-        "ticker": "LLY",
-        "name": "Lilly(Eli) & Company",
+        "rank": 45,
+        "ticker": "ASML",
+        "name": "ASML Holding NV",
         "kind": "stock",
-        "buzz": 73.2,
-        "mentions": 64,
-        "bull": 27,
-        "bear": 2,
-        "trend": "falling",
+        "buzz": 79.9,
+        "mentions": 127,
+        "bull": 34,
+        "bear": 16,
+        "trend": "rising",
         "hist": [
-          79.38,
-          83.79,
-          81.34,
-          78.67,
-          80.05,
-          80.29,
-          73.2
+          79.06,
+          77.57,
+          80.09,
+          80.56,
+          80.34,
+          83.45,
+          79.9
         ]
       },
       {
-        "rank": 53,
+        "rank": 46,
         "ticker": "MRNA",
         "name": "Moderna Inc",
         "kind": "stock",
-        "buzz": 73.2,
-        "mentions": 76,
-        "bull": 5,
-        "bear": 3,
+        "buzz": 79.8,
+        "mentions": 163,
+        "bull": 21,
+        "bear": 7,
         "trend": "stable",
         "hist": [
           77.39,
@@ -2876,18 +2703,38 @@
           77.09,
           79.27,
           76.86,
-          73.2
+          79.8
         ]
       },
       {
-        "rank": 54,
+        "rank": 47,
+        "ticker": "AMC",
+        "name": "AMC Entertainment Holdings Inc - Class A",
+        "kind": "stock",
+        "buzz": 79.6,
+        "mentions": 140,
+        "bull": 22,
+        "bear": 16,
+        "trend": "falling",
+        "hist": [
+          81.97,
+          85.0,
+          85.0,
+          83.52,
+          84.24,
+          81.28,
+          79.6
+        ]
+      },
+      {
+        "rank": 48,
         "ticker": "UBER",
         "name": "Uber Technologies Inc",
         "kind": "stock",
-        "buzz": 73.1,
-        "mentions": 77,
-        "bull": 14,
-        "bear": 3,
+        "buzz": 79.6,
+        "mentions": 152,
+        "bull": 24,
+        "bear": 7,
         "trend": "stable",
         "hist": [
           79.55,
@@ -2896,17 +2743,497 @@
           80.18,
           81.46,
           80.13,
-          73.1
+          79.6
+        ]
+      },
+      {
+        "rank": 49,
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc",
+        "kind": "stock",
+        "buzz": 79.3,
+        "mentions": 129,
+        "bull": 21,
+        "bear": 5,
+        "trend": "stable",
+        "hist": [
+          79.15,
+          81.62,
+          81.21,
+          78.87,
+          82.48,
+          80.18,
+          79.3
+        ]
+      },
+      {
+        "rank": 50,
+        "ticker": "SHOP",
+        "name": "Shopify Inc - Class A",
+        "kind": "stock",
+        "buzz": 79.1,
+        "mentions": 112,
+        "bull": 28,
+        "bear": 2,
+        "trend": "rising",
+        "hist": [
+          83.28,
+          68.6,
+          70.33,
+          76.87,
+          80.06,
+          78.51,
+          79.1
+        ]
+      },
+      {
+        "rank": 51,
+        "ticker": "JPM",
+        "name": "JPMorgan Chase & Company",
+        "kind": "stock",
+        "buzz": 79.0,
+        "mentions": 125,
+        "bull": 22,
+        "bear": 5,
+        "trend": "falling",
+        "hist": [
+          79.03,
+          79.14,
+          81.76,
+          81.31,
+          81.58,
+          79.37,
+          79.0
+        ]
+      },
+      {
+        "rank": 52,
+        "ticker": "KO",
+        "name": "Coca-Cola Company",
+        "kind": "stock",
+        "buzz": 79.0,
+        "mentions": 134,
+        "bull": 22,
+        "bear": 5,
+        "trend": "rising",
+        "hist": [
+          79.62,
+          79.99,
+          80.15,
+          80.37,
+          81.13,
+          81.42,
+          79.0
+        ]
+      },
+      {
+        "rank": 53,
+        "ticker": "ONDS",
+        "name": "Ondas Holdings Inc",
+        "kind": "stock",
+        "buzz": 79.0,
+        "mentions": 97,
+        "bull": 36,
+        "bear": 6,
+        "trend": "falling",
+        "hist": [
+          81.14,
+          82.85,
+          82.26,
+          80.71,
+          82.41,
+          78.93,
+          79.0
+        ]
+      },
+      {
+        "rank": 54,
+        "ticker": "WMT",
+        "name": "Walmart Inc",
+        "kind": "stock",
+        "buzz": 79.0,
+        "mentions": 134,
+        "bull": 25,
+        "bear": 12,
+        "trend": "stable",
+        "hist": [
+          80.55,
+          82.21,
+          81.68,
+          81.48,
+          82.68,
+          83.39,
+          79.0
         ]
       },
       {
         "rank": 55,
+        "ticker": "DELL",
+        "name": "Dell Technologies Inc - Class C",
+        "kind": "stock",
+        "buzz": 78.9,
+        "mentions": 127,
+        "bull": 26,
+        "bear": 12,
+        "trend": "falling",
+        "hist": [
+          82.94,
+          87.18,
+          87.89,
+          83.63,
+          83.85,
+          80.22,
+          78.9
+        ]
+      },
+      {
+        "rank": 56,
+        "ticker": "BABA",
+        "name": "Alibaba Group Holding Ltd",
+        "kind": "stock",
+        "buzz": 78.8,
+        "mentions": 163,
+        "bull": 14,
+        "bear": 31,
+        "trend": "rising",
+        "hist": [
+          79.23,
+          78.39,
+          78.97,
+          79.8,
+          82.16,
+          78.15,
+          78.8
+        ]
+      },
+      {
+        "rank": 57,
+        "ticker": "HIMS",
+        "name": "Hims & Hers Health Inc - Class A",
+        "kind": "stock",
+        "buzz": 78.8,
+        "mentions": 112,
+        "bull": 21,
+        "bear": 11,
+        "trend": "falling",
+        "hist": [
+          79.52,
+          82.0,
+          83.31,
+          81.97,
+          82.24,
+          81.3,
+          78.8
+        ]
+      },
+      {
+        "rank": 58,
+        "ticker": "LLY",
+        "name": "Lilly(Eli) & Company",
+        "kind": "stock",
+        "buzz": 78.6,
+        "mentions": 115,
+        "bull": 33,
+        "bear": 3,
+        "trend": "falling",
+        "hist": [
+          79.38,
+          83.79,
+          81.34,
+          78.67,
+          80.05,
+          80.29,
+          78.6
+        ]
+      },
+      {
+        "rank": 59,
+        "ticker": "QCOM",
+        "name": "Qualcomm Inc",
+        "kind": "stock",
+        "buzz": 78.5,
+        "mentions": 117,
+        "bull": 22,
+        "bear": 1,
+        "trend": "rising",
+        "hist": [
+          78.76,
+          78.11,
+          78.14,
+          78.34,
+          80.4,
+          77.48,
+          78.5
+        ]
+      },
+      {
+        "rank": 60,
+        "ticker": "SMCI",
+        "name": "Super Micro Computer Inc",
+        "kind": "stock",
+        "buzz": 78.5,
+        "mentions": 134,
+        "bull": 21,
+        "bear": 7,
+        "trend": "stable",
+        "hist": [
+          78.49,
+          80.26,
+          79.24,
+          81.33,
+          81.57,
+          80.87,
+          78.5
+        ]
+      },
+      {
+        "rank": 61,
+        "ticker": "OKTA",
+        "name": "Okta Inc - Class A",
+        "kind": "stock",
+        "buzz": 78.4,
+        "mentions": 111,
+        "bull": 27,
+        "bear": 1,
+        "trend": "rising",
+        "hist": [
+          72.59,
+          73.04,
+          68.66,
+          73.29,
+          80.0,
+          75.22,
+          78.4
+        ]
+      },
+      {
+        "rank": 62,
+        "ticker": "CRWD",
+        "name": "Crowdstrike Holdings Inc - Class A",
+        "kind": "stock",
+        "buzz": 78.3,
+        "mentions": 103,
+        "bull": 34,
+        "bear": 14,
+        "trend": "falling",
+        "hist": [
+          83.66,
+          84.83,
+          81.65,
+          80.49,
+          81.56,
+          77.88,
+          78.3
+        ]
+      },
+      {
+        "rank": 63,
+        "ticker": "STX",
+        "name": "Seagate Technology Holdings Plc",
+        "kind": "stock",
+        "buzz": 78.3,
+        "mentions": 104,
+        "bull": 18,
+        "bear": 13,
+        "trend": "rising",
+        "hist": [
+          76.03,
+          73.1,
+          78.29,
+          78.15,
+          80.74,
+          79.46,
+          78.3
+        ]
+      },
+      {
+        "rank": 64,
+        "ticker": "PANW",
+        "name": "Palo Alto Networks Inc",
+        "kind": "stock",
+        "buzz": 77.8,
+        "mentions": 102,
+        "bull": 27,
+        "bear": 2,
+        "trend": "stable",
+        "hist": [
+          81.47,
+          81.33,
+          79.83,
+          80.06,
+          82.69,
+          79.06,
+          77.8
+        ]
+      },
+      {
+        "rank": 65,
+        "ticker": "DJT",
+        "name": "Trump Media & Technology Group Corp",
+        "kind": "stock",
+        "buzz": 77.7,
+        "mentions": 114,
+        "bull": 7,
+        "bear": 18,
+        "trend": "rising",
+        "hist": [
+          75.45,
+          69.11,
+          72.02,
+          73.55,
+          74.92,
+          77.33,
+          77.7
+        ]
+      },
+      {
+        "rank": 66,
+        "ticker": "ADBE",
+        "name": "Adobe Inc",
+        "kind": "stock",
+        "buzz": 77.6,
+        "mentions": 114,
+        "bull": 35,
+        "bear": 4,
+        "trend": "rising",
+        "hist": [
+          74.42,
+          74.49,
+          74.29,
+          77.42,
+          81.96,
+          82.27,
+          77.6
+        ]
+      },
+      {
+        "rank": 67,
+        "ticker": "MA",
+        "name": "Mastercard Incorporated - Class A",
+        "kind": "stock",
+        "buzz": 77.5,
+        "mentions": 65,
+        "bull": 35,
+        "bear": 5,
+        "trend": "rising",
+        "hist": [
+          73.92,
+          74.88,
+          73.77,
+          77.14,
+          77.41,
+          77.81,
+          77.5
+        ]
+      },
+      {
+        "rank": 68,
+        "ticker": "SCHD",
+        "name": "SCHWAB U.S. DIVIDEND EQUITY ETF",
+        "kind": "etf",
+        "buzz": 77.4,
+        "mentions": 71,
+        "bull": 65,
+        "bear": 7,
+        "trend": "falling",
+        "hist": [
+          76.72,
+          77.3,
+          80.84,
+          78.28,
+          79.3,
+          80.37,
+          77.4
+        ]
+      },
+      {
+        "rank": 69,
+        "ticker": "VOO",
+        "name": "VANGUARD 500 INDEX FUND ETF SHARES",
+        "kind": "etf",
+        "buzz": 77.4,
+        "mentions": 67,
+        "bull": 54,
+        "bear": 4,
+        "trend": "falling",
+        "hist": [
+          79.59,
+          78.61,
+          81.73,
+          77.02,
+          79.31,
+          80.3,
+          77.4
+        ]
+      },
+      {
+        "rank": 70,
+        "ticker": "000660",
+        "name": "SK Hynix",
+        "kind": "stock",
+        "buzz": 77.1,
+        "mentions": 51,
+        "bull": 37,
+        "bear": 2,
+        "trend": "rising",
+        "hist": [
+          73.63,
+          74.56,
+          75.46,
+          72.52,
+          80.86,
+          77.54,
+          77.1
+        ]
+      },
+      {
+        "rank": 71,
+        "ticker": "BAC",
+        "name": "Bank Of America Corp",
+        "kind": "stock",
+        "buzz": 77.1,
+        "mentions": 114,
+        "bull": 10,
+        "bear": 2,
+        "trend": "rising",
+        "hist": [
+          78.73,
+          76.73,
+          76.86,
+          77.76,
+          80.21,
+          79.99,
+          77.1
+        ]
+      },
+      {
+        "rank": 72,
+        "ticker": "NKE",
+        "name": "Nike Inc - Class B",
+        "kind": "stock",
+        "buzz": 77.1,
+        "mentions": 110,
+        "bull": 13,
+        "bear": 5,
+        "trend": "falling",
+        "hist": [
+          76.74,
+          81.3,
+          78.63,
+          78.18,
+          79.37,
+          78.0,
+          77.1
+        ]
+      },
+      {
+        "rank": 73,
         "ticker": "ANET",
         "name": "Arista Networks Inc",
         "kind": "stock",
-        "buzz": 72.9,
-        "mentions": 61,
-        "bull": 43,
+        "buzz": 77.0,
+        "mentions": 94,
+        "bull": 40,
         "bear": 0,
         "trend": "rising",
         "hist": [
@@ -2916,178 +3243,78 @@
           77.82,
           78.25,
           78.78,
-          72.9
+          77.0
         ]
       },
       {
-        "rank": 56,
-        "ticker": "ASML",
-        "name": "ASML Holding NV",
+        "rank": 74,
+        "ticker": "ICE",
+        "name": "Intercontinental Exchange Inc",
         "kind": "stock",
-        "buzz": 72.9,
-        "mentions": 49,
-        "bull": 29,
-        "bear": 20,
-        "trend": "rising",
-        "hist": [
-          79.06,
-          77.57,
-          80.09,
-          80.56,
-          80.34,
-          83.45,
-          72.9
-        ]
-      },
-      {
-        "rank": 57,
-        "ticker": "NIO",
-        "name": "NIO Inc",
-        "kind": "stock",
-        "buzz": 72.9,
-        "mentions": 64,
-        "bull": 25,
-        "bear": 2,
-        "trend": "rising",
-        "hist": [
-          78.9,
-          80.5,
-          80.66,
-          79.51,
-          82.95,
-          78.54,
-          72.9
-        ]
-      },
-      {
-        "rank": 58,
-        "ticker": "SMCI",
-        "name": "Super Micro Computer Inc",
-        "kind": "stock",
-        "buzz": 72.8,
-        "mentions": 71,
-        "bull": 17,
+        "buzz": 77.0,
+        "mentions": 56,
+        "bull": 43,
         "bear": 4,
-        "trend": "stable",
+        "trend": "rising",
         "hist": [
-          78.49,
-          80.26,
-          79.24,
-          81.33,
-          81.57,
-          80.87,
-          72.8
+          50.7,
+          44.34,
+          29.49,
+          32.62,
+          0.0,
+          52.83,
+          77.0
         ]
       },
       {
-        "rank": 59,
-        "ticker": "NKE",
-        "name": "Nike Inc - Class B",
+        "rank": 75,
+        "ticker": "IONQ",
+        "name": "IonQ Inc",
         "kind": "stock",
-        "buzz": 72.7,
-        "mentions": 64,
-        "bull": 9,
-        "bear": 3,
+        "buzz": 77.0,
+        "mentions": 97,
+        "bull": 26,
+        "bear": 5,
+        "trend": "rising",
+        "hist": [
+          80.01,
+          77.87,
+          79.83,
+          78.63,
+          80.61,
+          78.3,
+          77.0
+        ]
+      },
+      {
+        "rank": 76,
+        "ticker": "CIFR",
+        "name": "Cipher Mining Inc",
+        "kind": "stock",
+        "buzz": 76.9,
+        "mentions": 84,
+        "bull": 27,
+        "bear": 12,
         "trend": "falling",
         "hist": [
-          76.74,
-          81.3,
-          78.63,
-          78.18,
-          79.37,
-          78.0,
-          72.7
+          82.68,
+          82.28,
+          82.39,
+          79.11,
+          81.69,
+          79.78,
+          76.9
         ]
       },
       {
-        "rank": 60,
-        "ticker": "PYPL",
-        "name": "PayPal Holdings Inc",
-        "kind": "stock",
-        "buzz": 72.7,
-        "mentions": 71,
-        "bull": 10,
-        "bear": 1,
-        "trend": "rising",
-        "hist": [
-          76.55,
-          70.29,
-          68.39,
-          75.04,
-          79.68,
-          75.99,
-          72.7
-        ]
-      },
-      {
-        "rank": 61,
-        "ticker": "ADBE",
-        "name": "Adobe Inc",
-        "kind": "stock",
-        "buzz": 72.5,
-        "mentions": 60,
-        "bull": 30,
-        "bear": 0,
-        "trend": "rising",
-        "hist": [
-          74.42,
-          74.49,
-          74.29,
-          77.42,
-          81.96,
-          82.27,
-          72.5
-        ]
-      },
-      {
-        "rank": 62,
-        "ticker": "BAC",
-        "name": "Bank Of America Corp",
-        "kind": "stock",
-        "buzz": 72.4,
-        "mentions": 66,
-        "bull": 8,
-        "bear": 3,
-        "trend": "rising",
-        "hist": [
-          78.73,
-          76.73,
-          76.86,
-          77.76,
-          80.21,
-          79.99,
-          72.4
-        ]
-      },
-      {
-        "rank": 63,
-        "ticker": "BA",
-        "name": "Boeing Company",
-        "kind": "stock",
-        "buzz": 72.3,
-        "mentions": 68,
-        "bull": 12,
-        "bear": 7,
-        "trend": "rising",
-        "hist": [
-          77.8,
-          78.62,
-          73.53,
-          73.28,
-          75.71,
-          73.58,
-          72.3
-        ]
-      },
-      {
-        "rank": 64,
+        "rank": 77,
         "ticker": "SHAZ",
         "name": "SharonAI Holdings Inc.",
         "kind": "stock",
-        "buzz": 72.3,
-        "mentions": 59,
-        "bull": 22,
-        "bear": 7,
+        "buzz": 76.9,
+        "mentions": 82,
+        "bull": 24,
+        "bear": 6,
         "trend": "rising",
         "hist": [
           68.14,
@@ -3096,118 +3323,18 @@
           65.29,
           22.53,
           73.06,
-          72.3
+          76.9
         ]
       },
       {
-        "rank": 65,
-        "ticker": "UAL",
-        "name": "United Airlines Holdings Inc",
-        "kind": "stock",
-        "buzz": 72.2,
-        "mentions": 74,
-        "bull": 41,
-        "bear": 0,
-        "trend": "rising",
-        "hist": [
-          72.49,
-          53.73,
-          42.01,
-          73.4,
-          75.34,
-          73.79,
-          72.2
-        ]
-      },
-      {
-        "rank": 66,
-        "ticker": "XYZ",
-        "name": "Block Inc. Class A Common Stock",
-        "kind": "stock",
-        "buzz": 72.2,
-        "mentions": 69,
-        "bull": 19,
-        "bear": 3,
-        "trend": "rising",
-        "hist": [
-          76.01,
-          67.52,
-          66.9,
-          74.08,
-          74.8,
-          75.96,
-          72.2
-        ]
-      },
-      {
-        "rank": 67,
-        "ticker": "HIMS",
-        "name": "Hims & Hers Health Inc - Class A",
-        "kind": "stock",
-        "buzz": 72.1,
-        "mentions": 62,
-        "bull": 11,
-        "bear": 3,
-        "trend": "falling",
-        "hist": [
-          79.52,
-          82.0,
-          83.31,
-          81.97,
-          82.24,
-          81.3,
-          72.1
-        ]
-      },
-      {
-        "rank": 68,
-        "ticker": "QCOM",
-        "name": "Qualcomm Inc",
-        "kind": "stock",
-        "buzz": 72.1,
-        "mentions": 66,
-        "bull": 15,
-        "bear": 0,
-        "trend": "rising",
-        "hist": [
-          78.76,
-          78.11,
-          78.14,
-          78.34,
-          80.4,
-          77.48,
-          72.1
-        ]
-      },
-      {
-        "rank": 69,
-        "ticker": "SNOW",
-        "name": "Snowflake Inc - Class A",
-        "kind": "stock",
-        "buzz": 72.1,
-        "mentions": 66,
-        "bull": 8,
-        "bear": 2,
-        "trend": "rising",
-        "hist": [
-          79.18,
-          65.41,
-          75.56,
-          80.95,
-          81.27,
-          78.96,
-          72.1
-        ]
-      },
-      {
-        "rank": 70,
+        "rank": 78,
         "ticker": "V",
         "name": "Visa Inc - Class A",
         "kind": "stock",
-        "buzz": 72.0,
-        "mentions": 65,
-        "bull": 14,
-        "bear": 2,
+        "buzz": 76.7,
+        "mentions": 104,
+        "bull": 21,
+        "bear": 1,
         "trend": "rising",
         "hist": [
           79.47,
@@ -3216,138 +3343,18 @@
           78.62,
           79.31,
           78.19,
-          72.0
+          76.7
         ]
       },
       {
-        "rank": 71,
-        "ticker": "XOM",
-        "name": "Exxon Mobil Corp",
-        "kind": "stock",
-        "buzz": 71.9,
-        "mentions": 69,
-        "bull": 9,
-        "bear": 0,
-        "trend": "rising",
-        "hist": [
-          76.98,
-          70.06,
-          68.87,
-          74.15,
-          76.69,
-          72.28,
-          71.9
-        ]
-      },
-      {
-        "rank": 72,
-        "ticker": "GS",
-        "name": "Goldman Sachs Group Inc",
-        "kind": "stock",
-        "buzz": 71.7,
-        "mentions": 26,
-        "bull": 8,
-        "bear": 8,
-        "trend": "stable",
-        "hist": [
-          72.03,
-          78.75,
-          77.4,
-          77.34,
-          79.85,
-          75.78,
-          71.7
-        ]
-      },
-      {
-        "rank": 73,
-        "ticker": "APP",
-        "name": "Applovin Corp - Class A",
-        "kind": "stock",
-        "buzz": 71.6,
-        "mentions": 45,
-        "bull": 40,
-        "bear": 2,
-        "trend": "stable",
-        "hist": [
-          80.93,
-          81.47,
-          80.11,
-          79.31,
-          82.15,
-          80.17,
-          71.6
-        ]
-      },
-      {
-        "rank": 74,
-        "ticker": "C",
-        "name": "Citigroup Inc",
-        "kind": "stock",
-        "buzz": 71.6,
-        "mentions": 64,
-        "bull": 14,
-        "bear": 9,
-        "trend": "rising",
-        "hist": [
-          74.68,
-          53.33,
-          76.23,
-          74.39,
-          76.23,
-          80.03,
-          71.6
-        ]
-      },
-      {
-        "rank": 75,
-        "ticker": "KEEL",
-        "name": "Keel Infrastructure Corp. Common Stock",
-        "kind": "stock",
-        "buzz": 71.6,
-        "mentions": 65,
-        "bull": 11,
-        "bear": 0,
-        "trend": "rising",
-        "hist": [
-          80.34,
-          75.45,
-          72.58,
-          74.88,
-          76.88,
-          80.42,
-          71.6
-        ]
-      },
-      {
-        "rank": 76,
-        "ticker": "PENN",
-        "name": "PENN Entertainment Inc",
-        "kind": "stock",
-        "buzz": 71.6,
-        "mentions": 77,
-        "bull": 0,
-        "bear": 0,
-        "trend": "rising",
-        "hist": [
-          70.84,
-          39.46,
-          0.0,
-          68.95,
-          75.38,
-          73.8,
-          71.6
-        ]
-      },
-      {
-        "rank": 77,
+        "rank": 79,
         "ticker": "FPS",
         "name": "Forgent Power Solutions, Inc.",
         "kind": "stock",
-        "buzz": 71.3,
-        "mentions": 57,
-        "bull": 9,
-        "bear": 2,
+        "buzz": 76.6,
+        "mentions": 90,
+        "bull": 14,
+        "bear": 4,
         "trend": "rising",
         "hist": [
           78.64,
@@ -3356,78 +3363,18 @@
           77.25,
           81.37,
           76.69,
-          71.3
-        ]
-      },
-      {
-        "rank": 78,
-        "ticker": "SCHD",
-        "name": "SCHWAB U.S. DIVIDEND EQUITY ETF",
-        "kind": "etf",
-        "buzz": 71.1,
-        "mentions": 23,
-        "bull": 70,
-        "bear": 4,
-        "trend": "falling",
-        "hist": [
-          76.72,
-          77.3,
-          80.84,
-          78.28,
-          79.3,
-          80.37,
-          71.1
-        ]
-      },
-      {
-        "rank": 79,
-        "ticker": "DIS",
-        "name": "Walt Disney Co (The)",
-        "kind": "stock",
-        "buzz": 71.0,
-        "mentions": 62,
-        "bull": 16,
-        "bear": 0,
-        "trend": "stable",
-        "hist": [
-          78.81,
-          79.64,
-          80.61,
-          80.05,
-          80.98,
-          79.43,
-          71.0
+          76.6
         ]
       },
       {
         "rank": 80,
-        "ticker": "CRWD",
-        "name": "Crowdstrike Holdings Inc - Class A",
-        "kind": "stock",
-        "buzz": 70.9,
-        "mentions": 43,
-        "bull": 23,
-        "bear": 12,
-        "trend": "falling",
-        "hist": [
-          83.66,
-          84.83,
-          81.65,
-          80.49,
-          81.56,
-          77.88,
-          70.9
-        ]
-      },
-      {
-        "rank": 81,
         "ticker": "WDC",
         "name": "Western Digital Corp",
         "kind": "stock",
-        "buzz": 70.9,
-        "mentions": 59,
-        "bull": 8,
-        "bear": 0,
+        "buzz": 76.6,
+        "mentions": 100,
+        "bull": 15,
+        "bear": 11,
         "trend": "rising",
         "hist": [
           78.5,
@@ -3436,358 +3383,58 @@
           75.44,
           79.92,
           78.2,
-          70.9
+          76.6
+        ]
+      },
+      {
+        "rank": 81,
+        "ticker": "ZETA",
+        "name": "Zeta Global Holdings Corp - Class A",
+        "kind": "stock",
+        "buzz": 76.5,
+        "mentions": 77,
+        "bull": 19,
+        "bear": 3,
+        "trend": "rising",
+        "hist": [
+          80.16,
+          80.09,
+          77.77,
+          77.94,
+          81.01,
+          78.01,
+          76.5
         ]
       },
       {
         "rank": 82,
-        "ticker": "CVX",
-        "name": "Chevron Corp",
+        "ticker": "GS",
+        "name": "Goldman Sachs Group Inc",
         "kind": "stock",
-        "buzz": 70.8,
-        "mentions": 51,
-        "bull": 16,
-        "bear": 2,
-        "trend": "rising",
+        "buzz": 76.4,
+        "mentions": 49,
+        "bull": 22,
+        "bear": 14,
+        "trend": "stable",
         "hist": [
-          78.42,
-          73.07,
-          72.67,
-          77.98,
-          75.87,
-          74.33,
-          70.8
+          72.03,
+          78.75,
+          77.4,
+          77.34,
+          79.85,
+          75.78,
+          76.4
         ]
       },
       {
         "rank": 83,
-        "ticker": "MS",
-        "name": "Morgan Stanley",
-        "kind": "stock",
-        "buzz": 70.8,
-        "mentions": 61,
-        "bull": 11,
-        "bear": 0,
-        "trend": "falling",
-        "hist": [
-          73.91,
-          82.03,
-          81.15,
-          78.83,
-          80.86,
-          76.21,
-          70.8
-        ]
-      },
-      {
-        "rank": 84,
-        "ticker": "BMNR",
-        "name": "BitMine Immersion Technologies Inc",
-        "kind": "stock",
-        "buzz": 70.7,
-        "mentions": 55,
-        "bull": 15,
-        "bear": 2,
-        "trend": "falling",
-        "hist": [
-          80.41,
-          78.87,
-          81.39,
-          79.43,
-          80.11,
-          77.72,
-          70.7
-        ]
-      },
-      {
-        "rank": 85,
-        "ticker": "MA",
-        "name": "Mastercard Incorporated - Class A",
-        "kind": "stock",
-        "buzz": 70.7,
-        "mentions": 37,
-        "bull": 30,
-        "bear": 3,
-        "trend": "rising",
-        "hist": [
-          73.92,
-          74.88,
-          73.77,
-          77.14,
-          77.41,
-          77.81,
-          70.7
-        ]
-      },
-      {
-        "rank": 86,
-        "ticker": "GLXY",
-        "name": "Galaxy Digital",
-        "kind": "stock",
-        "buzz": 70.6,
-        "mentions": 60,
-        "bull": 32,
-        "bear": 2,
-        "trend": "rising",
-        "hist": [
-          69.79,
-          67.1,
-          73.34,
-          77.39,
-          75.36,
-          73.7,
-          70.6
-        ]
-      },
-      {
-        "rank": 87,
-        "ticker": "PINS",
-        "name": "Pinterest Inc - Class A",
-        "kind": "stock",
-        "buzz": 70.6,
-        "mentions": 72,
-        "bull": 0,
-        "bear": 0,
-        "trend": "rising",
-        "hist": [
-          68.53,
-          76.93,
-          73.5,
-          72.54,
-          75.5,
-          73.19,
-          70.6
-        ]
-      },
-      {
-        "rank": 88,
-        "ticker": "T",
-        "name": "AT&T Inc",
-        "kind": "stock",
-        "buzz": 70.6,
-        "mentions": 59,
-        "bull": 8,
-        "bear": 10,
-        "trend": "rising",
-        "hist": [
-          66.84,
-          41.02,
-          44.22,
-          66.81,
-          75.5,
-          74.38,
-          70.6
-        ]
-      },
-      {
-        "rank": 89,
-        "ticker": "UUUU",
-        "name": "Energy Fuels Inc",
-        "kind": "stock",
-        "buzz": 70.6,
-        "mentions": 56,
-        "bull": 9,
-        "bear": 2,
-        "trend": "rising",
-        "hist": [
-          76.72,
-          66.56,
-          59.84,
-          72.03,
-          75.32,
-          74.49,
-          70.6
-        ]
-      },
-      {
-        "rank": 90,
-        "ticker": "PG",
-        "name": "Procter & Gamble Company",
-        "kind": "stock",
-        "buzz": 70.5,
-        "mentions": 59,
-        "bull": 5,
-        "bear": 0,
-        "trend": "rising",
-        "hist": [
-          75.99,
-          71.03,
-          68.53,
-          73.5,
-          76.02,
-          75.47,
-          70.5
-        ]
-      },
-      {
-        "rank": 91,
-        "ticker": "IOVA",
-        "name": "Iovance Biotherapeutics Inc",
-        "kind": "stock",
-        "buzz": 70.4,
-        "mentions": 66,
-        "bull": 2,
-        "bear": 0,
-        "trend": "rising",
-        "hist": [
-          75.05,
-          67.4,
-          49.39,
-          72.82,
-          75.06,
-          73.9,
-          70.4
-        ]
-      },
-      {
-        "rank": 92,
-        "ticker": "VZ",
-        "name": "Verizon Communications Inc",
-        "kind": "stock",
-        "buzz": 70.4,
-        "mentions": 59,
-        "bull": 8,
-        "bear": 2,
-        "trend": "rising",
-        "hist": [
-          72.69,
-          57.07,
-          60.45,
-          70.16,
-          78.66,
-          75.45,
-          70.4
-        ]
-      },
-      {
-        "rank": 93,
-        "ticker": "FLNC",
-        "name": "Fluence Energy Inc - Class A",
-        "kind": "stock",
-        "buzz": 70.3,
-        "mentions": 70,
-        "bull": 0,
-        "bear": 0,
-        "trend": "stable",
-        "hist": [
-          77.93,
-          80.37,
-          70.51,
-          74.9,
-          78.63,
-          71.09,
-          70.3
-        ]
-      },
-      {
-        "rank": 94,
-        "ticker": "PEP",
-        "name": "PepsiCo Inc",
-        "kind": "stock",
-        "buzz": 70.3,
-        "mentions": 40,
-        "bull": 22,
-        "bear": 0,
-        "trend": "rising",
-        "hist": [
-          70.98,
-          68.22,
-          62.56,
-          74.99,
-          76.97,
-          73.27,
-          70.3
-        ]
-      },
-      {
-        "rank": 95,
-        "ticker": "RIVN",
-        "name": "Rivian Automotive Inc - Class A",
-        "kind": "stock",
-        "buzz": 70.2,
-        "mentions": 45,
-        "bull": 20,
-        "bear": 2,
-        "trend": "rising",
-        "hist": [
-          78.41,
-          69.79,
-          73.52,
-          75.98,
-          78.79,
-          75.26,
-          70.2
-        ]
-      },
-      {
-        "rank": 96,
-        "ticker": "LUV",
-        "name": "Southwest Airlines Company",
-        "kind": "stock",
-        "buzz": 70.1,
-        "mentions": 64,
-        "bull": 0,
-        "bear": 0,
-        "trend": "rising",
-        "hist": [
-          70.41,
-          29.33,
-          35.76,
-          68.78,
-          75.21,
-          73.19,
-          70.1
-        ]
-      },
-      {
-        "rank": 97,
-        "ticker": "NET",
-        "name": "Cloudflare Inc - Class A",
-        "kind": "stock",
-        "buzz": 70.1,
-        "mentions": 41,
-        "bull": 17,
-        "bear": 2,
-        "trend": "rising",
-        "hist": [
-          76.25,
-          72.97,
-          74.54,
-          78.57,
-          78.35,
-          73.02,
-          70.1
-        ]
-      },
-      {
-        "rank": 98,
-        "ticker": "ARM",
-        "name": "Arm Holdings plc.",
-        "kind": "stock",
-        "buzz": 70.0,
-        "mentions": 49,
-        "bull": 10,
-        "bear": 6,
-        "trend": "falling",
-        "hist": [
-          79.98,
-          78.09,
-          81.29,
-          76.92,
-          78.71,
-          74.17,
-          70.0
-        ]
-      },
-      {
-        "rank": 99,
         "ticker": "SOXL",
         "name": "DIREXION DAILY SEMICONDUCTOR BULL 3X SHARES",
         "kind": "etf",
-        "buzz": 70.0,
-        "mentions": 33,
-        "bull": 52,
-        "bear": 15,
+        "buzz": 76.4,
+        "mentions": 66,
+        "bull": 45,
+        "bear": 18,
         "trend": "falling",
         "hist": [
           82.37,
@@ -3796,18 +3443,198 @@
           80.34,
           82.9,
           77.64,
-          70.0
+          76.4
         ]
       },
       {
-        "rank": 100,
+        "rank": 84,
+        "ticker": "ASST",
+        "name": "Asset Entities Inc - Class B",
+        "kind": "stock",
+        "buzz": 76.0,
+        "mentions": 74,
+        "bull": 26,
+        "bear": 4,
+        "trend": "falling",
+        "hist": [
+          69.91,
+          82.11,
+          84.03,
+          80.11,
+          81.53,
+          77.55,
+          76.0
+        ]
+      },
+      {
+        "rank": 85,
+        "ticker": "BRK",
+        "name": "Berkshire Hathaway Inc",
+        "kind": "stock",
+        "buzz": 76.0,
+        "mentions": 72,
+        "bull": 12,
+        "bear": 3,
+        "trend": "rising",
+        "hist": [
+          75.07,
+          72.15,
+          71.29,
+          75.41,
+          76.12,
+          80.72,
+          76.0
+        ]
+      },
+      {
+        "rank": 86,
+        "ticker": "KXIAY",
+        "name": "Kioxia Holdings Corporation/ADR",
+        "kind": "stock",
+        "buzz": 76.0,
+        "mentions": 31,
+        "bull": 42,
+        "bear": 10,
+        "trend": "rising",
+        "hist": [
+          41.82,
+          34.77,
+          46.05,
+          68.72,
+          73.82,
+          75.09,
+          76.0
+        ]
+      },
+      {
+        "rank": 87,
+        "ticker": "DIS",
+        "name": "Walt Disney Co (The)",
+        "kind": "stock",
+        "buzz": 75.9,
+        "mentions": 96,
+        "bull": 26,
+        "bear": 1,
+        "trend": "stable",
+        "hist": [
+          78.81,
+          79.64,
+          80.61,
+          80.05,
+          80.98,
+          79.43,
+          75.9
+        ]
+      },
+      {
+        "rank": 88,
+        "ticker": "MS",
+        "name": "Morgan Stanley",
+        "kind": "stock",
+        "buzz": 75.9,
+        "mentions": 90,
+        "bull": 11,
+        "bear": 2,
+        "trend": "falling",
+        "hist": [
+          73.91,
+          82.03,
+          81.15,
+          78.83,
+          80.86,
+          76.21,
+          75.9
+        ]
+      },
+      {
+        "rank": 89,
+        "ticker": "VRT",
+        "name": "Vertiv Holdings Co - Class A",
+        "kind": "stock",
+        "buzz": 75.9,
+        "mentions": 57,
+        "bull": 35,
+        "bear": 0,
+        "trend": "falling",
+        "hist": [
+          78.81,
+          80.81,
+          80.94,
+          77.95,
+          79.06,
+          76.98,
+          75.9
+        ]
+      },
+      {
+        "rank": 90,
+        "ticker": "CVX",
+        "name": "Chevron Corp",
+        "kind": "stock",
+        "buzz": 75.8,
+        "mentions": 86,
+        "bull": 20,
+        "bear": 2,
+        "trend": "stable",
+        "hist": [
+          78.42,
+          73.07,
+          72.67,
+          77.98,
+          75.87,
+          74.33,
+          75.8
+        ]
+      },
+      {
+        "rank": 91,
+        "ticker": "BB",
+        "name": "BlackBerry Ltd",
+        "kind": "stock",
+        "buzz": 75.7,
+        "mentions": 94,
+        "bull": 13,
+        "bear": 4,
+        "trend": "rising",
+        "hist": [
+          78.36,
+          71.76,
+          76.71,
+          74.91,
+          79.73,
+          74.84,
+          75.7
+        ]
+      },
+      {
+        "rank": 92,
+        "ticker": "LRCX",
+        "name": "Lam Research Corp",
+        "kind": "stock",
+        "buzz": 75.7,
+        "mentions": 91,
+        "bull": 10,
+        "bear": 4,
+        "trend": "rising",
+        "hist": [
+          75.08,
+          70.54,
+          75.53,
+          75.59,
+          78.37,
+          75.66,
+          75.7
+        ]
+      },
+      {
+        "rank": 93,
         "ticker": "TGT",
         "name": "Target Corp",
         "kind": "stock",
-        "buzz": 70.0,
-        "mentions": 57,
-        "bull": 5,
-        "bear": 5,
+        "buzz": 75.7,
+        "mentions": 83,
+        "bull": 12,
+        "bear": 8,
         "trend": "rising",
         "hist": [
           80.15,
@@ -3816,7 +3643,147 @@
           77.46,
           79.29,
           80.39,
-          70.0
+          75.7
+        ]
+      },
+      {
+        "rank": 94,
+        "ticker": "ARM",
+        "name": "Arm Holdings plc.",
+        "kind": "stock",
+        "buzz": 75.6,
+        "mentions": 81,
+        "bull": 15,
+        "bear": 7,
+        "trend": "falling",
+        "hist": [
+          79.98,
+          78.09,
+          81.29,
+          76.92,
+          78.71,
+          74.17,
+          75.6
+        ]
+      },
+      {
+        "rank": 95,
+        "ticker": "AXP",
+        "name": "American Express Company",
+        "kind": "stock",
+        "buzz": 75.3,
+        "mentions": 60,
+        "bull": 15,
+        "bear": 3,
+        "trend": "rising",
+        "hist": [
+          68.89,
+          72.28,
+          70.88,
+          70.8,
+          73.62,
+          78.82,
+          75.3
+        ]
+      },
+      {
+        "rank": 96,
+        "ticker": "GLXY",
+        "name": "Galaxy Digital",
+        "kind": "stock",
+        "buzz": 75.3,
+        "mentions": 87,
+        "bull": 33,
+        "bear": 5,
+        "trend": "stable",
+        "hist": [
+          69.79,
+          67.1,
+          73.34,
+          77.39,
+          75.36,
+          73.7,
+          75.3
+        ]
+      },
+      {
+        "rank": 97,
+        "ticker": "PYPL",
+        "name": "PayPal Holdings Inc",
+        "kind": "stock",
+        "buzz": 75.2,
+        "mentions": 99,
+        "bull": 10,
+        "bear": 3,
+        "trend": "rising",
+        "hist": [
+          76.55,
+          70.29,
+          68.39,
+          75.04,
+          79.68,
+          75.99,
+          75.2
+        ]
+      },
+      {
+        "rank": 98,
+        "ticker": "RIVN",
+        "name": "Rivian Automotive Inc - Class A",
+        "kind": "stock",
+        "buzz": 75.2,
+        "mentions": 77,
+        "bull": 26,
+        "bear": 5,
+        "trend": "rising",
+        "hist": [
+          78.41,
+          69.79,
+          73.52,
+          75.98,
+          78.79,
+          75.26,
+          75.2
+        ]
+      },
+      {
+        "rank": 99,
+        "ticker": "TEAM",
+        "name": "Atlassian Corporation - Class A",
+        "kind": "stock",
+        "buzz": 75.2,
+        "mentions": 83,
+        "bull": 8,
+        "bear": 19,
+        "trend": "rising",
+        "hist": [
+          76.63,
+          57.85,
+          66.11,
+          69.34,
+          75.0,
+          69.44,
+          75.2
+        ]
+      },
+      {
+        "rank": 100,
+        "ticker": "NUAI",
+        "name": "New Era Energy & Digital Inc",
+        "kind": "stock",
+        "buzz": 75.1,
+        "mentions": 66,
+        "bull": 33,
+        "bear": 5,
+        "trend": "rising",
+        "hist": [
+          73.36,
+          60.5,
+          70.24,
+          74.63,
+          77.34,
+          78.47,
+          75.1
         ]
       }
     ],
@@ -3923,7 +3890,7 @@
   "ledger_degraded": 0,
   "ledger_probe_errors": 0,
   "ledger_probe_attempted": 200,
-  "ledger_probed": 176,
+  "ledger_probed": 174,
   "nine_yellow": 33,
   "nine_yellow_blocked": false
 }
