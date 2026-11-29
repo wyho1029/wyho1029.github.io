@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T20:01:59+08:00",
+ "updated_at": "2026-11-30T07:01:48+08:00",
  "handles": [
   "aleabitoreddit",
   "wliang",
@@ -17590,11 +17590,21 @@
      "summary": "可能成為Sivers 2028年後客戶。",
      "r7": null,
      "r30": null
+    },
+    {
+     "date": "2026-11-29",
+     "author": "sunxliao",
+     "tweet_id": "2127115945680506993",
+     "url": "https://x.com/sunxliao/status/2127115945680506993",
+     "stance": "bullish",
+     "summary": "作者睇好蘋果，提到摺疊手機同 iPhone Duo，並指股價走勢強勁。",
+     "r7": null,
+     "r30": null
     }
    ],
    "yellow": null,
    "gain": 22.0,
-   "ai_summary": "最新立場偏向審慎樂觀：aleabitoreddit 喺 11 月 28 日提出蘋果舊版 iOS 存在可信安全漏洞、用戶開網站就可能被入侵嘅風險提示，但翌日又指蘋果可能成為 Sivers 2028 年後客戶，維持建設性看法；sunxliao 同 wliang 就分別以摺疊手機同連續三周藍鑽石訊號為由睇好。主要論述點包括蘋果受惠於 OpenAI 同 Anthropic 使用其產品、OpenAI 囤積大量 Mac mini 同 Mac Studio 帶動需求、與 SIVE 合作獲確認，以及開發自家 AI agent 對推論需求同資本開支有正面影響。整體而言，多數提及由中性轉向睇好，未見明確轉軚看淡，唯一風險提示係上述安全漏洞同裝置端 AI 推論未成熟、蘋果喺 AI 競賽唔算突出。",
+   "ai_summary": "最新立場偏向睇好：sunxliao 喺 11 月 16 至 29 日持續唱好摺疊手機同 iPhone Duo，指技術走勢出現連續三周藍鑽石訊號、股價強勁；aleabitoreddit 亦喺 11 月 29 日提到蘋果可能成為 Sivers 2028 年後客戶。論述點主要圍繞蘋果受惠 AI 推論需求同基建資本開支、OpenAI 大量採購 Mac mini 同 Mac Studio、與 SIVE 合作獲確認，以及摺疊手機可免受 AI 衝擊。風險提示方面，aleabitoreddit 喺 11 月 28 日轉向睇淡，指蘋果存在非常可信嘅安全漏洞，舊版 iOS 用戶只要開啟網站就可能被黑客入侵、數據有風險；另外 11 月 19 日亦提過裝置端推論未成熟、蘋果喺 AI 競賽唔算突出。",
    "theme": "AI"
   },
   "MSFT": {
@@ -32444,11 +32454,21 @@
      "summary": "作者將 SHAZ 列入 neocloud 觀察名單，認為現時走勢好好。",
      "r7": null,
      "r30": null
+    },
+    {
+     "date": "2026-11-29",
+     "author": "sunxliao",
+     "tweet_id": "2127150926293295161",
+     "url": "https://x.com/sunxliao/status/2127150926293295161",
+     "stance": "bullish",
+     "summary": "作者將 SHAZ 加入觀察名單，認為市場情緒正在回暖，正等待本週小時圖黃金區間被強勢收復。",
+     "r7": null,
+     "r30": null
     }
    ],
    "yellow": null,
    "gain": -78.4,
-   "ai_summary": "最新立場係一致看好：aleabitoreddit 由七月急跌後視為買入機會，到十月將 SHAZ 列入組合並看好25美元價位；sunxliao 就由十一月中起持續將 SHAZ 歸入 neocloud 復甦主題嘅受惠名單，十一月十九日更明言底部已到。論述點集中喺澳洲主權數據中心、AI／雲端同 neocloud 行情復甦，以及清算後反彈22.82%嘅強勁表現。兩人立場都冇轉軚，亦冇明確風險提示。",
+   "ai_summary": "最新立場係兩位大V都偏向看好：sunxliao喺11月中至月底多次將SHAZ列入neocloud復甦主題嘅睇好名單同觀察名單，認為底部已到、走勢好好、市場情緒回暖，正等小時圖黃金區間被強勢收復；aleabitoreddit就由7月初未表態轉為7月底起持續看好，認為急跌後係買入機會、清算後反彈22.82%屬強勁表現，並將SHAZ視為AI/雲端持倉、列入組合睇好25美元價位。論述點集中喺澳洲主權數據中心、neocloud行情受惠同低位反彈。風險提示方面，aleabitoreddit早期提到急跌同清算，sunxliao則提到要等黃金區間被收復，反映仍未完全確認轉勢。",
    "theme": "主權AI"
   },
   "PANW": {
@@ -32522,11 +32542,21 @@
      "summary": "作者認為Palo Alto Networks仍有很大上升空間。",
      "r7": null,
      "r30": null
+    },
+    {
+     "date": "2026-11-29",
+     "author": "sunxliao",
+     "tweet_id": "2127166926266986661",
+     "url": "https://x.com/sunxliao/status/2127166926266986661",
+     "stance": "neutral",
+     "summary": "作者將 PANW 列入觀察名單，指其做防火牆兼 CyberArk 身份業務。",
+     "r7": null,
+     "r30": null
     }
    ],
    "yellow": null,
    "gain": 2.6,
-   "ai_summary": "wliang 最新立場係看好，認為 PANW 仍有很大上升空間，並指佢已準備好跟隨板塊反彈，之前亦提過走勢與 CRWD 相似、高時間框架準備再上一浪，以及預期網絡安全股持續走強；佢喺 2026-07-05 曾持中性並指整體風險仍高，之後轉為看好。aleabitoreddit 最新亦偏看好，引用 Palo Alto 十一月研究記錄 25 次針對 19 個組織的行動支持 AI 防禦開支論點，但 2026-11-16 只提及 CEO 不能取代 Jensen，未對 PANW 本身明確表態。",
+   "ai_summary": "wliang 最新立場偏樂觀，認為 PANW 仍有很大上升空間，論述主要係板塊反彈、走勢似 CRWD 同高時間框架再上一浪；佢由 7 月中性轉向 9 月起持續睇好，未見轉軚或風險提示。aleabitoreddit 最新偏正面，引用 Palo Alto 十一月研究記錄 25 次針對 19 個組織的行動，支持 AI 防禦開支論點，但 11 月 16 日曾只提及 CEO 不能取代 Jensen、未明確表態。sunxliao 則中性，將 PANW 列入觀察名單，指其做防火牆兼 CyberArk 身份業務。",
    "theme": "其他"
   },
   "CRWD": {
@@ -36504,9 +36534,7 @@
      "r30": -2.3
     }
    ],
-   "yellow": {
-    "mon": 80
-   },
+   "yellow": null,
    "gain": 14.7,
    "ai_summary": "根據歷史數據，sunxliao 對 GAP 的立場由 8 月 27 日的 neutral（未明確表態）轉為 8 月 28 日的 bullish（看好），最新立場為看漲。論述點僅基於股價單日大漲 14.56% 的表現，未提供基本面或技術面深入分析。未有提及轉軚或風險提示，但立場轉變迅速，需注意僅依賴單日漲幅的觀點可能缺乏持續性支撐。",
    "theme": "其他"
@@ -36710,11 +36738,21 @@
      "summary": "作者認為TENB的技術型態有利上漲，因有三重藍鑽訊號、金區突破及回測，且失效點明確。",
      "r7": -8.3,
      "r30": -8.4
+    },
+    {
+     "date": "2026-11-29",
+     "author": "sunxliao",
+     "tweet_id": "2127166926266986661",
+     "url": "https://x.com/sunxliao/status/2127166926266986661",
+     "stance": "neutral",
+     "summary": "作者將 TENB 列入觀察名單，指其做漏洞與曝險管理。",
+     "r7": null,
+     "r30": null
     }
    ],
    "yellow": null,
    "gain": 25.5,
-   "ai_summary": "根據最新數據，sunxliao 在 2026-08-27 對 TENB 持看多立場，主要論點為技術型態出現三重藍鑽訊號、金區突破及回測，且失效點明確，顯示上漲動能強勁。目前未見明顯轉軚或風險提示，立場維持樂觀。",
+   "ai_summary": "sunxliao 最新對 TENB 轉為中性，只列入觀察名單，指其業務做漏洞與曝險管理。此前於 2026-08-27 他曾看多，理由是技術型態出現三重藍鑽訊號、金區突破及回測，且失效點明確。由看多轉為中性屬立場軟化，但未見明確風險提示。",
    "theme": "其他"
   },
   "GDX": {
@@ -39752,11 +39790,22 @@
      "summary": "作者指周線藍鑽形態今日會確認，本週價格走勢耐人尋味，暗示有人知道內情。",
      "r7": null,
      "r30": null
+    },
+    {
+     "date": "2026-11-29",
+     "author": "wliang",
+     "tweet_id": "2127121383503368568",
+     "url": "https://x.com/wliang/status/2127121383503368568",
+     "stance": "bullish",
+     "summary": "作者認為突破阻力後有望上漲，目標價21美元。",
+     "target": 21.0,
+     "r7": null,
+     "r30": null
     }
    ],
    "yellow": null,
    "gain": -40.2,
-   "ai_summary": "最新立場係三位大V都偏看好：wliang喺9月8日指GRRR處於強力支撐位、適合開始日內交易，預期約45%上漲空間；sunxliao喺11月25日指4小時圖出現三重藍鑽並企穩黃金之上，短線可能展開第3浪。論述點集中喺支撐位、藍鑽形態同波浪結構；wliang喺11月27日再指周線藍鑽形態當日確認，並話本週走勢耐人尋味、暗示有人知道內情，屬帶揣測嘅講法，但未見明確轉軚或風險提示。",
+   "ai_summary": "最新立場係一致睇好：wliang 喺 9 月 8 日指 GRRR 處於強力支撐位、適合日內交易並預期約 45% 上漲空間，11 月 27 日再指周線藍鑽形態當日確認、本周走勢耐人尋味暗示有人知道內情，11 月 29 日則指突破阻力後有望上漲、目標價 21 美元；sunxliao 於 11 月 25 日指 4 小時圖出現三重藍鑽並企穩黃金之上、短線可能展開第 3 浪。論述主要圍繞支撐位、藍鑽形態、突破阻力同目標價。期間未見轉軚，亦無明確風險提示。",
    "theme": "其他"
   },
   "ACVA": {
@@ -39825,11 +39874,21 @@
      "summary": "作者認為CIBR ETF走勢看漲，一旦突破上方阻力將大幅上升。",
      "r7": 1.4,
      "r30": null
+    },
+    {
+     "date": "2026-11-29",
+     "author": "sunxliao",
+     "tweet_id": "2127166926266986661",
+     "url": "https://x.com/sunxliao/status/2127166926266986661",
+     "stance": "neutral",
+     "summary": "作者將 CIBR 列入網絡安全觀察名單，視為行業 ETF 籃子。",
+     "r7": null,
+     "r30": null
     }
    ],
    "yellow": null,
    "gain": -2.4,
-   "ai_summary": "wliang 最新立場仍然看漲，認為 CIBR ETF 一旦突破上方阻力就會大幅上升。佢之前提過嘅論述點包括：9月中出現買入訊號、高時間框架走勢轉趨樂觀，9月尾突破逐步如預期發展。三次提及都維持看漲，冇轉軚，亦冇明確風險提示。",
+   "ai_summary": "wliang 最新立場仍偏多，指 CIBR ETF 已出現買入訊號，高時間框架走勢轉趨樂觀，突破正逐步如預期發展，並認為一旦升穿上方阻力將大幅上升。sunxliao 則持中性，只將 CIBR 列入網絡安全觀察名單，視為行業 ETF 籃子。整體未見轉軚，亦無明確風險提示。",
    "theme": "網路安全"
   },
   "DFTX": {
@@ -41741,12 +41800,32 @@
      "summary": "作者認為 NTSK 嘅網絡安全主題正突破向上，進入未知領域。",
      "r7": null,
      "r30": null
+    },
+    {
+     "date": "2026-11-29",
+     "author": "sunxliao",
+     "tweet_id": "2127166926266986661",
+     "url": "https://x.com/sunxliao/status/2127166926266986661",
+     "stance": "bullish",
+     "summary": "作者認為 NTSK 嘅圖表係名單中最好。",
+     "r7": null,
+     "r30": null
+    },
+    {
+     "date": "2026-11-29",
+     "author": "sunxliao",
+     "tweet_id": "2127073923431096655",
+     "url": "https://x.com/sunxliao/status/2127073923431096655",
+     "stance": "bullish",
+     "summary": "作者認為NTSK受惠網絡安全主題，AI普及帶動安全預算增長，技術走勢呈三藍突破，看好後市。",
+     "r7": null,
+     "r30": null
     }
    ],
    "yellow": null,
    "gain": 21.3,
    "earnings": "2026-12-03",
-   "ai_summary": "最新立場係睇好：sunxliao 喺 11 月 27 日兩次提到 NTSK，認為網絡安全主題即將跑贏、正突破向上並進入未知領域，佢亦已買入包括 NTSK 在內嘅龍頭股份。wliang 早前指 NTSK 曾帶來 32% 交易回報，若突破白銀阻力位後市路徑清晰。暫時未見轉軚，亦冇明確風險提示。",
+   "ai_summary": "最新立場係兩位大V都偏看好：wliang 指 NTSK 曾帶來 32% 交易回報，若突破白銀阻力位後市路徑清晰；sunxliao 認為網絡安全主題正突破向上、NTSK 圖表係名單中最好，並受惠 AI 普及帶動安全預算增長及三藍突破。論述點集中喺網絡安全主題跑贏、技術走勢突破同 AI 需求推動。期間未見轉軚，亦冇明確風險提示。",
    "theme": "其他"
   },
   "TME": {
@@ -42003,11 +42082,62 @@
    "gain": 4.8,
    "ai_summary": "最新立場係睇好，論點係 CEO 預期記憶體同 NAND 等關鍵零件供應緊張至少持續到 2028 下半年，有利定價。呢條數據冇提到之前有冇轉軚，亦冇風險提示。",
    "theme": "AI雲"
+  },
+  "OKTA": {
+   "mentions": [
+    {
+     "date": "2026-11-29",
+     "author": "sunxliao",
+     "tweet_id": "2127166926266986661",
+     "url": "https://x.com/sunxliao/status/2127166926266986661",
+     "stance": "neutral",
+     "summary": "作者將 OKTA 列入觀察名單，指其做身份與登入管理。",
+     "r7": null,
+     "r30": null
+    }
+   ],
+   "yellow": null,
+   "gain": null,
+   "theme": "身份安全"
+  },
+  "S": {
+   "mentions": [
+    {
+     "date": "2026-11-29",
+     "author": "sunxliao",
+     "tweet_id": "2127166926266986661",
+     "url": "https://x.com/sunxliao/status/2127166926266986661",
+     "stance": "neutral",
+     "summary": "作者將 S 列入觀察名單，指其做 AI 端點防護。",
+     "r7": null,
+     "r30": null
+    }
+   ],
+   "yellow": null,
+   "gain": null,
+   "theme": "AI端點防護"
+  },
+  "SAIL": {
+   "mentions": [
+    {
+     "date": "2026-11-29",
+     "author": "sunxliao",
+     "tweet_id": "2127166926266986661",
+     "url": "https://x.com/sunxliao/status/2127166926266986661",
+     "stance": "neutral",
+     "summary": "作者將 SAIL 列入觀察名單，指其做身份治理。",
+     "r7": null,
+     "r30": null
+    }
+   ],
+   "yellow": null,
+   "gain": null,
+   "theme": "身份安全"
   }
  },
  "kol_stats": {
   "wliang": {
-   "calls": 1066,
+   "calls": 1067,
    "n7": 999,
    "win7": 39,
    "n30": 928,
@@ -42035,7 +42165,7 @@
    }
   },
   "sunxliao": {
-   "calls": 1152,
+   "calls": 1156,
    "n7": 1067,
    "win7": 40,
    "n30": 999,
