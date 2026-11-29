@@ -1,48 +1,14 @@
 {
-  "generated": "2026-11-29 19:43",
-  "run_type": "daily",
-  "scanned": 2898,
+  "generated": "2026-11-29 19:55",
+  "run_type": "weekly",
+  "scanned": 2857,
   "thresholds": {
     "day": 80,
     "week": 80,
     "mon": 80
   },
   "timeframes": {
-    "day": [
-      {
-        "code": "US.BOOM",
-        "name": "DMC Global Inc.",
-        "sector": "Industrials",
-        "close": 7.130000114440918,
-        "score": 87,
-        "trend": 50,
-        "hdly": 0,
-        "vol": 20,
-        "vol_ratio": 2.71,
-        "vol_ratio_prev5": 4.95,
-        "hc": null,
-        "bar_complete": true,
-        "stop_ref": null,
-        "risk_pct": null,
-        "risk_atr": null,
-        "target_2r": null,
-        "mcdxx": 7,
-        "macd": 10,
-        "second_yellow": 0,
-        "sy_pattern": false,
-        "sy_above_ma": "na/na",
-        "sy_ma_slope": "na/na",
-        "futu": null,
-        "mktcap": 146456960,
-        "pe": null,
-        "rating": "",
-        "target": 10.0,
-        "earnings": "2027-02-24",
-        "summary": "DMC Global Inc. provides various products and engineered solutions for the construction, energy, and industrial processing markets worldwide. It operates through three segments: Arcadia Products, DynaEnergetics, and NobelClad. The Arcadia Products segment offers designed, engineered, fabricated, and finished aluminum framing systems, windows, curtain walls, storefronts, entrance systems, and other architectural components for use in commercial exteriors; and interior framing and partitions comprising framing systems, aluminum doors, sliding systems, and glazing systems. This segment also provi",
-        "news": [],
-        "why": "日K 轉黃 87分：站穩上升 MA30/MA40（趨勢回調）、放量 2.71x、MACD 水上（零軸之上）、動能蓄勢（死低）。"
-      }
-    ],
+    "day": [],
     "week": [
       {
         "code": "US.NAVN",
@@ -314,12 +280,6 @@
   },
   "volume_watch": [
     {
-      "code": "US.BMGL",
-      "close": 0.3709999918937683,
-      "spike_mult": 58.7,
-      "spike_date": "2026-11-27"
-    },
-    {
       "code": "US.WCCB",
       "close": 61.459999084472656,
       "spike_mult": 27.3,
@@ -329,18 +289,6 @@
       "code": "US.KRSA",
       "close": 40.369998931884766,
       "spike_mult": 26.0,
-      "spike_date": "2026-11-27"
-    },
-    {
-      "code": "US.AEHL",
-      "close": 12.899999618530273,
-      "spike_mult": 25.9,
-      "spike_date": "2026-11-27"
-    },
-    {
-      "code": "US.RCBC",
-      "close": 57.369998931884766,
-      "spike_mult": 24.2,
       "spike_date": "2026-11-27"
     }
   ],
@@ -1867,9 +1815,9 @@
     }
   },
   "x_buzz": {
-    "updated": "2026-11-29 19:43",
+    "updated": "2026-11-29 19:55",
     "stale": false,
-    "quota_left": 242,
+    "quota_left": 240,
     "rows": [
       {
         "rank": 1,
@@ -1877,7 +1825,7 @@
         "name": "NVIDIA Corp",
         "kind": "stock",
         "buzz": 86.4,
-        "mentions": 652,
+        "mentions": 653,
         "bull": 38,
         "bear": 16,
         "trend": "falling",
@@ -1937,7 +1885,7 @@
         "name": "Tesla Inc",
         "kind": "stock",
         "buzz": 84.0,
-        "mentions": 378,
+        "mentions": 379,
         "bull": 39,
         "bear": 13,
         "trend": "falling",
@@ -1957,7 +1905,7 @@
         "name": "Iris Energy Ltd",
         "kind": "stock",
         "buzz": 83.9,
-        "mentions": 318,
+        "mentions": 320,
         "bull": 34,
         "bear": 19,
         "trend": "falling",
@@ -1996,8 +1944,8 @@
         "ticker": "GOOGL",
         "name": "Alphabet Inc - Class A",
         "kind": "stock",
-        "buzz": 82.8,
-        "mentions": 271,
+        "buzz": 82.9,
+        "mentions": 275,
         "bull": 51,
         "bear": 9,
         "trend": "falling",
@@ -2008,7 +1956,7 @@
           87.94,
           88.39,
           87.13,
-          82.8
+          82.9
         ]
       },
       {
@@ -2016,8 +1964,8 @@
         "ticker": "NBIS",
         "name": "Nebius Group N.V. - Class A",
         "kind": "stock",
-        "buzz": 82.7,
-        "mentions": 256,
+        "buzz": 82.9,
+        "mentions": 261,
         "bull": 36,
         "bear": 10,
         "trend": "falling",
@@ -2028,7 +1976,7 @@
           87.79,
           88.34,
           87.47,
-          82.7
+          82.9
         ]
       },
       {
@@ -2176,9 +2124,9 @@
         "ticker": "META",
         "name": "Meta Platforms Inc - Class A",
         "kind": "stock",
-        "buzz": 79.8,
-        "mentions": 138,
-        "bull": 33,
+        "buzz": 79.9,
+        "mentions": 140,
+        "bull": 34,
         "bear": 9,
         "trend": "falling",
         "hist": [
@@ -2188,7 +2136,7 @@
           86.96,
           87.69,
           85.09,
-          79.8
+          79.9
         ]
       },
       {
@@ -2197,8 +2145,8 @@
         "name": "Microstrategy Inc - Class A",
         "kind": "stock",
         "buzz": 79.8,
-        "mentions": 147,
-        "bull": 31,
+        "mentions": 148,
+        "bull": 30,
         "bear": 18,
         "trend": "falling",
         "hist": [
@@ -2253,6 +2201,26 @@
       },
       {
         "rank": 20,
+        "ticker": "PLTR",
+        "name": "Palantir Technologies Inc - Class A",
+        "kind": "stock",
+        "buzz": 79.5,
+        "mentions": 134,
+        "bull": 29,
+        "bear": 8,
+        "trend": "falling",
+        "hist": [
+          83.58,
+          85.66,
+          87.41,
+          86.36,
+          87.96,
+          84.67,
+          79.5
+        ]
+      },
+      {
+        "rank": 21,
         "ticker": "RKLB",
         "name": "Rocket Lab USA Inc",
         "kind": "stock",
@@ -2269,26 +2237,6 @@
           87.14,
           83.56,
           79.4
-        ]
-      },
-      {
-        "rank": 21,
-        "ticker": "PLTR",
-        "name": "Palantir Technologies Inc - Class A",
-        "kind": "stock",
-        "buzz": 79.3,
-        "mentions": 131,
-        "bull": 29,
-        "bear": 8,
-        "trend": "falling",
-        "hist": [
-          83.58,
-          85.66,
-          87.41,
-          86.36,
-          87.96,
-          84.67,
-          79.3
         ]
       },
       {
@@ -2533,6 +2481,26 @@
       },
       {
         "rank": 34,
+        "ticker": "COIN",
+        "name": "Coinbase Global Inc - Class A",
+        "kind": "stock",
+        "buzz": 76.6,
+        "mentions": 114,
+        "bull": 11,
+        "bear": 8,
+        "trend": "falling",
+        "hist": [
+          78.07,
+          82.74,
+          86.34,
+          84.27,
+          85.87,
+          81.98,
+          76.6
+        ]
+      },
+      {
+        "rank": 35,
         "ticker": "OPEN",
         "name": "Opendoor Technologies Inc",
         "kind": "stock",
@@ -2549,26 +2517,6 @@
           83.16,
           81.25,
           76.5
-        ]
-      },
-      {
-        "rank": 35,
-        "ticker": "COIN",
-        "name": "Coinbase Global Inc - Class A",
-        "kind": "stock",
-        "buzz": 76.4,
-        "mentions": 113,
-        "bull": 12,
-        "bear": 8,
-        "trend": "falling",
-        "hist": [
-          78.07,
-          82.74,
-          86.34,
-          84.27,
-          85.87,
-          81.98,
-          76.4
         ]
       },
       {
@@ -3897,6 +3845,15 @@
       "first_week": "2026-10-30"
     },
     {
+      "code": "US.QNBC",
+      "name": "QNB Corp.",
+      "sector": "",
+      "close": 46.19,
+      "mm_streak": 48,
+      "hot_streak": 123,
+      "first_week": "2026-11-27"
+    },
+    {
       "code": "US.ETON",
       "name": "Eton Pharmaceuticals, Inc.",
       "sector": "",
@@ -3906,15 +3863,6 @@
       "first_week": "2026-08-07"
     },
     {
-      "code": "US.BWFG",
-      "name": "Bankwell Financial Group, Inc.",
-      "sector": "Financial Services",
-      "close": 68.85,
-      "mm_streak": 25,
-      "hot_streak": 75,
-      "first_week": "2026-09-11"
-    },
-    {
       "code": "US.KNSA",
       "name": "Kiniksa Pharmaceuticals International, plc",
       "sector": "",
@@ -3922,15 +3870,6 @@
       "mm_streak": 23,
       "hot_streak": 25,
       "first_week": "2026-09-18"
-    },
-    {
-      "code": "US.RCBC",
-      "name": "River City Bank",
-      "sector": "",
-      "close": 57.37,
-      "mm_streak": 19,
-      "hot_streak": 28,
-      "first_week": "2026-10-16"
     },
     {
       "code": "US.SAFT",
@@ -3980,11 +3919,11 @@
   ],
   "momentum_peg_errors": 0,
   "ledger_errors": 0,
-  "ledger_skipped": "codes 2898 隻 ≠ universe 檔 2857 隻（唔完整 universe）",
+  "ledger_skipped": "",
   "ledger_degraded": 0,
   "ledger_probe_errors": 0,
-  "ledger_probe_attempted": 0,
-  "ledger_probed": 0,
-  "nine_yellow": 32,
+  "ledger_probe_attempted": 200,
+  "ledger_probed": 176,
+  "nine_yellow": 33,
   "nine_yellow_blocked": false
 }
